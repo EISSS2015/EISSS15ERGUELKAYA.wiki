@@ -135,21 +135,21 @@ Tina Watlosz ist 32 Jahre alt geboren in Dormagen. Gebürtige Polin ihre Familie
 Die Identifizierung und Erstellung von Nutzungskontexten dient zur Ermittlung von Anforderungen der Benutzer. Zuvor sollen die User-Needs erarbeitet werden. Diese ergeben sich aus den  erzielten Ergebnissen der User-Profiles und den Personae. 
 
 ###Reiter:
-+Pferd pflegen
-+Pferd trainieren
-+neue Ortschaften und Routen entdecken
-+neue Freunde mit demselben Interesse kennenlernen
-+neue Rittarten erlernen
++Pferd pflegen    
++Pferd trainieren    
++neue Ortschaften und Routen entdecken    
++neue Freunde mit demselben Interesse kennenlernen    
++neue Rittarten erlernen    
 
 ###Reiter-Interessierte:
-+Reiten erlernen
-+soziale Kontakte knüpfen
-+mit Gleichgesinnten Unternehmungen durchführen
-+Informationen erlangen
++Reiten erlernen    
++soziale Kontakte knüpfen     
++mit Gleichgesinnten Unternehmungen durchführen    
++Informationen erlangen    
 
 ###Sponsoren:
-+für das eigene Unternehmen werben
-+die Domäne unterstützen und fördern
++für das eigene Unternehmen werben     
++die Domäne unterstützen und fördern    
 
 Die Nutzungskontexte werden nun tabellarisch anhand der Aufgaben, des physischen und sozialen Umfelds und den Arbeitsmittel der Stakeholder ermittelt. 
 
