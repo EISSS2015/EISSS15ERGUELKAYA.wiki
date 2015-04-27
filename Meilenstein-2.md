@@ -1,5 +1,4 @@
 #Zielhierarchie
-
 Im Folgenden werden die Ziele des Projekts dargelegt. Eine konkrete Formulierung der Ziele ist für die weitere Planung zwingend notwendig und trägt zum Erfolg des Projekts bei.
 
 ##Strategische Ziele
