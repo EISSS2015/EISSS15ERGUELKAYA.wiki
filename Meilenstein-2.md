@@ -14,13 +14,13 @@ Zunächst sollte eine Benutzermodellierung durchgeführt werden, damit alle Erwa
 Die Gestaltung des User Interfaces soll möglichst unkompliziert gestaltet werden, um den Benutzern der Anwendung eine komfortable Nutzung auch während eines Rittes zu ermöglichen.
 Um die Reiter auf dem aktuellsten Stand halten zu können, sollen sie über wichtige Neuigkeiten, wie ein nahender Unwetter informiert werden.
 
-
 ##Operative Ziele
 
 Die operativen Ziele befassen sich mit der Frage, welche Schritte durchgeführt werden müssen, um das Endziel zu erreichen.
 Die technischen Anforderungen an das System müssen gefunden werden. Dafür ist eine Abwägung zwischen unterschiedlichen Möglichkeiten notwendig. Es soll ein Prototyp erstellt werden, der die benötigten Funktionen technisch durchspielen kann und somit die Proof-Of-Concepts erfüllt.
 Optional kann ein Paperbased-Prototyp erstellt werden.
 Der Prototyp soll anschließend von realen Testpersonen getestet werden.
+
 
 
 #related-works
@@ -34,14 +34,11 @@ Durch die ReiterApp \cite{lit1} soll es Benutzern der Anwendung gelingen die Mom
 Als positives Feedback ist zu erwähnen, dass verschiedene Kartenansichten genutzt werden können.  
 Im Großen und Ganzen ist die Applikation ein gut geeignetes Community-Portal, womit es ermöglicht wird die Momente festzuhalten und mit Freunden zu teilen und neue Routen zu entdecken. Jedoch sind einige wichtige Funktionalitäten, die für den Reiter auswärts von Bedeutung sind nicht mit inbegriffen. Beispielsweise werden die Benutzer nicht über wichtige Wetterinformationen informiert. Umgebungsinformationen sind ebenfalls nicht vorhanden. 
 
-
 ##Cavallo-Reitcoach
-
 
 Bei der Cavallo-Reitcoach \cite{lit2} handelt es sich um eine Applikation, die verschiedene Übungseinheiten und Strategien anbietet. Die Übungseinheiten bestehen aus Text und Bild. Informationen zum Schwierigkeitsgrad, Ausrüstung für das Pferd und dem Reiter oder Trainingsorte sind auch vorhanden. 
 
 Im Vergleich zur ReiterApp bietet diese Applikation nur die Möglichkeit das Pferd zu fördern. Dadurch könnte eine potenzielle Verbesserung des Pferdes erreicht werden. Allerdings werden keinerlei Routen zum Planen und Entdecken angeboten, welches unser primäres Ziel des Projekts darstellt.
-
 
 ##sonstige
 
