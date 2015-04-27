@@ -5,8 +5,6 @@ Im Folgenden werden die Ziele des Projekts dargelegt. Eine konkrete Formulierung
 ##Strategische Ziele
 
 Durch die folgenden Ziele sollte den Benutzern der Anwendung eine Möglichkeit gegeben werden das Reiten außerhalb des eigenen Hofs möglichst angenehm zu planen und zu gestalten.
-\newline
-\newline
 Als primäres Ziel soll auf langfristiger Sicht die individuelle Routenplanung einfach und übersichtlich ermöglicht werden, sodass die Reiter vorausschauend planen können. Automatische Informationen über die Route erhalten und über das Wetter informiert werden. Dem Benutzer soll die Möglichkeit geboten werden ihre Erfahrungen untereinander auszutauschen und somit auch die Möglichkeit haben sich an den Routen von anderen Benutzern zu orientieren.
 
 ##Taktische Ziele
