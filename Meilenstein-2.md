@@ -29,14 +29,14 @@ Eine Marktrecherche ist zwingend notwendig, um das eigene Projekt von den Konkur
 
 ##ReiterApp
 
-Durch die ReiterApp \cite{lit1} soll es Benutzern der Anwendung gelingen die Momente im Alltag festzuhalten und zu dokumentieren. Dies geschieht in der Form von Aufzeichnungen von Routen oder aber auch durch Fotos, die jeder Benutzer mit anderen Benutzern teilen kann. Es handelt sich bei dieser App um eine Community, die versucht Freunde, die als gemeinsames Interesse das Reiten teilen, zusammen zu bringen. Als zusätzliches Feature werden aktuelle News aus der Pferdewelt angezeigt.
+Durch die ReiterApp soll es Benutzern der Anwendung gelingen die Momente im Alltag festzuhalten und zu dokumentieren. Dies geschieht in der Form von Aufzeichnungen von Routen oder aber auch durch Fotos, die jeder Benutzer mit anderen Benutzern teilen kann. Es handelt sich bei dieser App um eine Community, die versucht Freunde, die als gemeinsames Interesse das Reiten teilen, zusammen zu bringen. Als zusätzliches Feature werden aktuelle News aus der Pferdewelt angezeigt.
 
 Als positives Feedback ist zu erwähnen, dass verschiedene Kartenansichten genutzt werden können.  
 Im Großen und Ganzen ist die Applikation ein gut geeignetes Community-Portal, womit es ermöglicht wird die Momente festzuhalten und mit Freunden zu teilen und neue Routen zu entdecken. Jedoch sind einige wichtige Funktionalitäten, die für den Reiter auswärts von Bedeutung sind nicht mit inbegriffen. Beispielsweise werden die Benutzer nicht über wichtige Wetterinformationen informiert. Umgebungsinformationen sind ebenfalls nicht vorhanden. 
 
 ##Cavallo-Reitcoach
 
-Bei der Cavallo-Reitcoach \cite{lit2} handelt es sich um eine Applikation, die verschiedene Übungseinheiten und Strategien anbietet. Die Übungseinheiten bestehen aus Text und Bild. Informationen zum Schwierigkeitsgrad, Ausrüstung für das Pferd und dem Reiter oder Trainingsorte sind auch vorhanden. 
+Bei der Cavallo-Reitcoach handelt es sich um eine Applikation, die verschiedene Übungseinheiten und Strategien anbietet. Die Übungseinheiten bestehen aus Text und Bild. Informationen zum Schwierigkeitsgrad, Ausrüstung für das Pferd und dem Reiter oder Trainingsorte sind auch vorhanden. 
 
 Im Vergleich zur ReiterApp bietet diese Applikation nur die Möglichkeit das Pferd zu fördern. Dadurch könnte eine potenzielle Verbesserung des Pferdes erreicht werden. Allerdings werden keinerlei Routen zum Planen und Entdecken angeboten, welches unser primäres Ziel des Projekts darstellt.
 
@@ -96,27 +96,27 @@ User Profiles stellen Charakterisierungen von Stakeholdern dar. Um die identifiz
 
 ###Zeynep M.
 
-+demographische Charakteristiken: 26, weiblich, Kerpen, Student
-+Berufserfahrungen: arbeitet neben dem Studium im Familienunternehmen als Änderunsschneiderin
-+formale Qualifikation: hat ihr Abitur gemacht und studiert jetzt Erziehungswissenschaften
-+Computer Kenntnisse und -Erfahrung: Standard-Kenntnisse
-+Fachwissen: Amateur-Reiterin
-+Fähigkeiten oder Einschränkungen: keine besonderen Fähigkeiten oder Einschränkungen
-+kultureller Hintergrund: ist Türkin, wurde in der Türkei geboren und ist in Deutschland aufgewachsen
-+spezielle Produkterfahrung: GPS-Tracker - jedoch nicht für das Reiten
-+Motivation, Motive: Möchte gerne auf längeren Strecken reiten
+*demographische Charakteristiken: 26, weiblich, Kerpen, Student    
+*Berufserfahrungen: arbeitet neben dem Studium im Familienunternehmen als Änderunsschneiderin     
+*formale Qualifikation: hat ihr Abitur gemacht und studiert jetzt Erziehungswissenschaften      
+*Computer Kenntnisse und -Erfahrung: Standard-Kenntnisse     
+*Fachwissen: Amateur-Reiterin    
+*Fähigkeiten oder Einschränkungen: keine besonderen Fähigkeiten oder Einschränkungen    
+*kultureller Hintergrund: ist Türkin, wurde in der Türkei geboren und ist in Deutschland aufgewachsen     
+*spezielle Produkterfahrung: GPS-Tracker - jedoch nicht für das Reiten    
+*Motivation, Motive: Möchte gerne auf längeren Strecken reiten    
 
 ###Tina
-+demographische Charakteristiken: 32, weiblich, Köln
-+Berufserfahrungen: arbeitet in einem Versandlager
-+formale Qualifikation: Realschulabschluss
-+Computer Kenntnisse und -Erfahrung: Standard-Kenntnisse
-+Fachwissen: Hobby-Reiterin
-+Fähigkeiten oder Einschränkungen: starker Orientierungssinn, trägt Brille und ist durch ihr Job zeitlich eingeschränkt.
-+kultureller Hintergrund: keine
-+spezielle Produkterfahrung: keine
-+Motivation, Motive: Eine vorausschauende Planung ihrer Routen.
-
++demographische Charakteristiken: 32, weiblich, Köln    
++Berufserfahrungen: arbeitet in einem Versandlager    
++formale Qualifikation: Realschulabschluss    
++Computer Kenntnisse und -Erfahrung: Standard-Kenntnisse    
++Fachwissen: Hobby-Reiterin    
++Fähigkeiten oder Einschränkungen: starker Orientierungssinn, trägt Brille und ist durch ihr Job zeitlich eingeschränkt.    
++kultureller Hintergrund: keine    
++spezielle Produkterfahrung: keine    
++Motivation, Motive: Eine vorausschauende Planung ihrer Routen.    
+   
 Zu den aufgelisteten Merkmalen können noch weitere hinzugefügt werden. 
 
 ##Personae
