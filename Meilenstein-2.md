@@ -17,9 +17,10 @@ Um die Reiter auf dem aktuellsten Stand halten zu können, sollen sie über wich
 ##Operative Ziele
 
 Die operativen Ziele befassen sich mit der Frage, welche Schritte durchgeführt werden müssen, um das Endziel zu erreichen.
+Eine Wahl zu den Techniken der Vorgehensmodelle zur Mensch-Computer-Interaktion sollte getroffen werden. 
 Die technischen Anforderungen an das System müssen gefunden werden. Dafür ist eine Abwägung zwischen unterschiedlichen Möglichkeiten notwendig. Es soll ein Prototyp erstellt werden, der die benötigten Funktionen technisch durchspielen kann und somit die Proof-Of-Concepts erfüllt.
-Optional kann ein Paperbased-Prototyp erstellt werden.
-Der Prototyp soll anschließend von realen Testpersonen getestet werden.
+Der Prototyp soll anschließend von realen Testpersonen getestet werden, welches in der Evaluierungsphase geschehen soll.
+
 
 
 
@@ -127,9 +128,9 @@ Auf jedem Profil erscheint unter der Funktion Neighbourhood Routen von anderen N
 
 #Risiken
 
-##Implementierung
+##Implementierung der Schnittstellen
 
-Das Projekt weist viele unterschiedliche technische Funktionalitäten auf, die umgesetzt werden müssen. Es besteht die Gefahr, dass die Umsetzung scheitert, da mehrere Schnittstellen implementiert werden müssen um die Funktionalitäten zu gewährleisten. Scheitert eine Abfrage kann der Dienst nicht erfolgreich ablaufen. Um dieses Risiko zu minimieren, sollten zunächst nur die als wichtig erachteten technischen Funktionalitäten des Systems realisiert werden.   Tritt dieses Risiko dennoch ein, können konkrete Alternativen, die in den Proof-Of-Concepts erarbeitet werden, den Erfolg des Projekts steuern.
+Das Projekt weist viele unterschiedliche technische Funktionalitäten auf, die umgesetzt werden müssen. Es besteht die Gefahr, dass die Umsetzung scheitert, da mehrere Schnittstellen implementiert werden müssen um die Funktionalitäten zu gewährleisten. Scheitert eine Abfrage kann der Dienst nicht erfolgreich ablaufen. Um dieses Risiko zu minimieren, sollten zunächst nur die als wichtig erachteten technischen Funktionalitäten des Systems realisiert werden. Ausserdem kann beispielsweise eine andere Schnittstelle zur Umsetzung gewählt werden. Tritt dieses Risiko dennoch ein, können konkrete Alternativen, die in den Proof-Of-Concepts erarbeitet werden, den Erfolg des Projekts steuern.
 
 ##Zeitliches Nicht-Erreichen des Ziels
 
