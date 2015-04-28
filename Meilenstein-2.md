@@ -47,8 +47,17 @@ Alternativ sind verschiedene GPS-Tracker optional verfügbar. Jedoch sind diese 
 
 #Alleinstellungsmerkmale
 
-Das Alleinstellungsmerkmal zeichnet sich dadurch aus, dass dem  Nutzer eine Anwendung geschaffen werden soll, die es ermöglicht, sichere und weitestgehend barrierefreie Routen zu planen und aufzuzeichnen. Dabei soll der Nutzer während der ganzen Zeit begleitet werden und automatische Informationen erhalten, die ihm bei seiner Unternehmung mit seinem Pferd erleichtert und von möglichen Gefahren abwendet. Der Reiter kann für ihn fremde Landschaften entdecken und bekannte Gefahren vorausschauend umgehen. Das ganze soll möglichst einfach jedoch ansprechend im Design realisiert werden, um die Benutzer eine komfortable Nutzung des Systems zu ermöglichen. 
+##Alleinstellungsmerkmale
 
+Das Alleinstellungsmerkmal zeichnet sich dadurch aus, dass dem Benutzer eine Anwendung geschaffen werden soll, die es ermöglicht, sichere und weitestgehend barrierefreie Routen zu planen und aufzuzeichnen. Dabei soll der Nutzer während der ganzen Zeit begleitet werden und automatische Informationen erhalten, die ihm bei seiner Unternehmung mit seinem Pferd erleichtert und von möglichen Gefahren abwendet. Das ganze soll möglichst einfach jedoch ansprechend im Design realisiert werden, um die Benutzer eine komfortable Nutzung des Systems zu ermöglichen. 
+
+##Routenplaner
+
+Der Routenplaner soll dem Benutzer die Möglichkeit für das Erstellen von neuen Routen geben. Die Route soll zusätzliche Informationen zur aktuellen Ortschaft und über eventuelle Gefahren beinhalten. Diese Gefahren können sowohl giftige Pflanzen, als auch gefährliche Straßenschäden sein. Der Benutzer soll durch die vorhandenen Informationen zu den Routen vorausschauend planen können. Der Reiter kann für ihn fremde Landschaften entdecken und bekannte Gefahren vorausschauend umgehen.
+
+##Wetterbenachrichtigungen
+
+Die Wetterbenachrichtigung soll die Benutzer vor Antritt des Unwetters zeitgerecht warnen, sodass die Planung einer Rückkehr zum Reiterhof vorgenommen werden kann. Ist der Reiterhof in unmittelbarer Nähe, kann der Reiter weitere Reiterhöfe in der Umgebung aufsuchen, indem er die Route öffnet.
 
 
 
@@ -71,105 +80,35 @@ Neben der ISO 9241 Teil 210 sind auch andere Vorgehensmodelle wie das Scenarioba
 Nach einer Abwägung der Vor- und Nachteile der Vorgehensmodelle, fällt die Wahl auf die Norm ISO 9241 Teil 210.
 Durch die vielen Vorteile der Norm, kann der Benutzer konkret analysiert werden. Der Benutzer wird in jedem Entwicklungsschritt mit eingebunden. Vielmehr sollte erwähnt werden, dass die Anbindung von realen Benutzern das System um ein vielfaches optimiert.
 
-##Identifizierung der Stakeholder
 
-Um eine möglichst präzise Benutzermodellierung zu erlangen, soll die Identifizierung von potentiellen Stakeholdern erfasst werden, welches für die menschen-zentrierte Gestaltung laut ISO 9241 Teil 210 notwendig ist.
+Im folgenden Abschnitt sollen geeigente Methoden für die Umsetzung der nutzerzentrierten Gestaltunglösung gewählt werden. Um präzisere Entscheidungen treffen zu können, soll der in Abbildung 1 dargestellte benutzerzentrierte Gestaltungsprozess nach der Norm ISO 9241 Teil 210 nochmals in Betracht gezogen werden. 
 
-Stakeholder werden als
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%202/prozess_0.png%3Fitok%3Dnvm10UP4.png)
 
-"Einzelperson oder Organisation, die ein Anrecht, einen Anteil, einen Anspruch oder ein Interesse auf ein beziehungsweise an einem System oder an dessen Merkmalen hat, die ihren Erfordernissen und Erwartungen entsprechen"
+Der erste Schritt besteht darin, dass der menschzentrierte Gestaltungsprozess geplant werden soll. Dies beginnt mit dem Verstehen und Festlegen des Nutzungskontextes. Die Identifizierung und Erstellung von Nutzungskontexten dient zur Ermittlung von Anforderungen der Benutzer. Um die Anforderungen der Benutzer spezifisch erfassen zu können, muss eine detaillierte Benutzermodellierung erstellt werden. Zunächst müssen die Stakeholder identifiziert und anschließend User Profiles erstellt werden. Zur Erstellung der User Profiles werden reale Testpersonen befragt. Anschließend sollen Personae erstellt werden, um die Merkmale der Testpersonen eindeutig darstellen zu können. Nach der Benutzermodellierung kann die Identifizierung des Nutzungskontextes erfasst werden. \newline \newline
+Um geeignete Gestaltungs-Lösungen zu finden, sollten in der Entwicklungsphase Papierbasierte-Prototypen erstellt werden. Computerbasierte Prototypen bieten zwar eine von selbst ablaufende Animationsmöglichkeit an, jedoch ist die Umsetzung einer Flash-Animation beispielsweise aus zeitlichen Gründen nicht realisierbar. Ausserdem sollte erwähnt werden, dass mehrere Lösungen zum Prototypen vorhanden sein sollten, um die bestmögliche Design-Lösung zu erhalten. Dieses Argument spricht für das Papierbasierte-Prototyp, da diese aus reinen Skizzen besteht und einen nicht zu großen Arbeitsaufwand, im Vergleich zur Animation, mit sich trägt. \newline \newline
+Zu guter Letzt soll die Evaluation durchgeführt werden. Ein analytisches Verfahren zur Evaluation mit Usability-Experten würde mit hohen Kosten zusammen hängen, weshalb ein empirisches Verfahren angewendet werden soll. Des weiteren wird zwischen quantitatives und qualitatives Verfahren unterschieden. Das quantitative Verfahren beruht sich auf der Evaluation von Ergebnissen, die zahlenbasiert vermessen werden sollen. Im Gegensatz dazu geht es beim qualitativen Verfahren um die sprachliche Einschätzung von Testpersonen.
 
-definiert. Dementsprechend werden zunächst die potentiellen Stakeholder aufgelistet und im weiteren Verlauf auf die in der Definition erwähnten Aspekte eingegangen.
+Es bieten sich folgende Evaluationsmethoden an: Heuristische Evaluation, Cognitive Walkthrough, AttrakDiff und Think Aloud. 
 
-###Reiter 
-Reiter sollen die primären Benutzer des Systems darstellen. Sie sollen mit dem System direkt interagieren. Die Anwendung soll hauptsächlich zu ihrem Nutzen sein. Sie sollen alle Funktionalitäten des Systems nutzen können, weshalb die Gestaltung besonders zu ihrem Interesse geplant und vorgenommen werden sollte. 
 
-###Reit-Interessierte 
-Hierbei handelt es sich um Benutzer, die Interesse an der selben Aktivität teilen. Reit-Interessierte Menschen stellen unsere sekundären Benutzer dar. Sie können die Anwendung zu sonstigen Zwecken nutzen, wie z.B interessenbedingt als Kommunikationsmittel. Selbstverständlich wird die eigentliche Funktionalität ihrerseits nicht nutzbar sein.
+Bei AttrakDiff handelt es sich um einen quantitativen Fragebogen, weshalb diese als Möglichkeit weg fällt.
 
-###Sponsoren 
-Durch die Anwendung könnten Sponsoren der Domäne Aufmerksamkeit erreichen. Die Anwendung soll nur auf den Reiter spezialisiert sein. Das bedeutet, dass Sponsoren nichts mit den Funktionalitäten der Anwendung anfangen können. Somit gelten sie als tertiäre Benutzer, die kein Interesse an dem System teilen, sondern als Zweckmäßigkeit nutzen können. 
 
-##User Profiles
+Die Heuristiken bei der heuristischen Evaluation sind stark verallgemeinert, sodass spezielle Anforderungen an die Usability beispielsweise nicht abgedeckt werden können.
 
-User Profiles stellen Charakterisierungen von Stakeholdern dar. Um die identifizierten Stakeholder möglichst genau charakterisieren zu können benötigt man Merkmale. Im nächsten Abschnitt sollen detaillierte Charakterisierung der aufgelisteten Stakeholder anhand von Merkmalen durchgeführt werden.
 
-###Zeynep M.
+Beim Cognitive Walkthrough findet die Evaluation mit Spezialisten der Mensch-Computer-Interaktion statt. Jedoch sollte die Evaluation von Benutzern durchgeführt werden, die Interesse an dem System teilen. Deshalb sollte als Evaluationsmethode Think Aloud bevorzugt werden. Dadurch käme auch die kognitive Sicht der Benutzer zum Vorschein. Die Methode wird von einem Moderator und dem Probanden durchgeführt. Es werden zwei Phasen unterschieden: die Aufwärmphase und die Evaluationsphase. Dabei soll der Proband in der Evaluatonsphase gewisse Funktionalitäten, die er vom Moderator als Anweisung erhält, simulieren können und dabei gleichzeitig laut denken. Es besteht zwar die Gefahr, dass die Probanden nicht genügend laut denken. Um dieses Problem zu vermeiden sollen sie in der Aufwärmphase reichlich ermutigt werden. 
 
-*demographische Charakteristiken: 26, weiblich, Kerpen, Student    
-*Berufserfahrungen: arbeitet neben dem Studium im Familienunternehmen als Änderunsschneiderin     
-*formale Qualifikation: hat ihr Abitur gemacht und studiert jetzt Erziehungswissenschaften      
-*Computer Kenntnisse und -Erfahrung: Standard-Kenntnisse     
-*Fachwissen: Amateur-Reiterin    
-*Fähigkeiten oder Einschränkungen: keine besonderen Fähigkeiten oder Einschränkungen    
-*kultureller Hintergrund: ist Türkin, wurde in der Türkei geboren und ist in Deutschland aufgewachsen     
-*spezielle Produkterfahrung: GPS-Tracker - jedoch nicht für das Reiten    
-*Motivation, Motive: Möchte gerne auf längeren Strecken reiten    
-
-###Tina
-+demographische Charakteristiken: 32, weiblich, Köln    
-+Berufserfahrungen: arbeitet in einem Versandlager    
-+formale Qualifikation: Realschulabschluss    
-+Computer Kenntnisse und -Erfahrung: Standard-Kenntnisse    
-+Fachwissen: Hobby-Reiterin    
-+Fähigkeiten oder Einschränkungen: starker Orientierungssinn, trägt Brille und ist durch ihr Job zeitlich eingeschränkt.    
-+kultureller Hintergrund: keine    
-+spezielle Produkterfahrung: keine    
-+Motivation, Motive: Eine vorausschauende Planung ihrer Routen.    
-   
-Zu den aufgelisteten Merkmalen können noch weitere hinzugefügt werden. 
-
-##Personae
-
-###Zeynep M.
-Zeynep M. ist 26 Jahre alt und Studentin der Uni Köln. Sie studiert im 6 Semester Erziehungswissenschaften und ist fast fertig mit ihrem Studium. Zeynep ist in der Türkei geboren und kam mit 6 Jahren nach Deutschland. Sie kam in einem kleinen Dorf am Rande der türkischen Stadt Maras auf die Welt. Die Eltern besaßen zu der Zeit einen Bauernhof in mitten einer großen Weide, sie lebten sehr abgelegen. Zeyneps Vater Ali M. hatte an einer renommierten Uni in Ankara Landwirtschaft und Agrarwirtschaft studiert. 
-Seinen Traum hatte er mit seiner kleinen Familie erfüllt, in dem er ein Bauernhof betrieb; mit mehreren Tieren und mehreren Feldern.
-Zeynep war immer ein aufgewecktes Kind und hat sich beim ersten Anblick in die Pferde verliebt gehabt. Ihr Vater hat sie schon mit drei Jahren auf ein kleines Pferd drauf gesetzt und ist mit ihr Runden gelaufen. Mit fünf Jahren konnte sich Zeynep schon selbst auf ein Pferd schwingen und es führen beim Lauf. Die Liebe zu den Pferden erfüllte Zeynep, und sie hatte ein Traum eines Tages irgendwann eigene Pferde zu besitzen.
-Zeyneps Familie sind Aleviten(eine muslimische Minderheiten die in der Ausübung des Islams sich von der Mehrheit der Sunniten unterscheidet), 1995 kam es zu Aufständen gegen die Aleviten in mehreren Teilen der Türkei unter anderem auch im Dorf von Zeyneps Familie. Der Vater hatte Angst um die Sicherheit seiner Familie verkaufte all seine Tiere und seinen Bauernhof und ist in die Großstadt geflohen. Aber auch dort wurden sie nicht in Ruhe gelassen. Daraufhin bekam er die Chance mit seiner Familie nach Deutschland zu fliehen. In Deutschland angekommen hat die Familie ein neues Zuhause bezogen und der Vater hat in einem Familien Betrieb in der Landwirtschaft ein guten Job bekommen. Zeynep hat zu der Zeit ihren Traum von ihren Pferden nicht losgelassen. Ihr Vater hat ihr zum Geburtstag über sein Chef das lang ersehnte wieder sehen mit Pferden ermöglichen können. Der Besitzer der Pferde hat Zeyneps Leidenschaft zu den Pferden gesehen und Zeynep zu der Zeit 8 Jahre alt angeboten mit den Pferden zu reiten wenn sie sie nach der Schule ab und an diese pflegt. Seither verbringt Zeynep ihre Freizeit auf dem Hof und reitet fast jedem Tag nimmt auch an diversen Amateur Turnieren teil. Ihr Ziel ist es in paar Jahren ihre eignen Pferde zu besitzen mit denen sie kranken Kindern hilft.
-
-###Tina Watlozs
-Tina Watlosz ist 32 Jahre alt geboren in Dormagen. Gebürtige Polin ihre Familie stammt aus Thorn eine Stadt in der Nähe der deutschen Grenze. Ihre Eltern kamen nach ihrer Hochzeit nach Deutschland und gründeten hier ihre Familie. Tina hat noch drei Brüder die älter sind als sie. Tina selbst ist ledig und wohnt in einer kleinen zwei Zimmer Wohnung in Dormagen. Sie selbst spricht fließend Polnisch und besucht ihre Großeltern wann sie kann. Ihre Großmutter ist Tinas Vorbild sie teilen die Leidenschaft zu den Pferden. Die Großmutter Patrizia ist 74 jahre alt und war in im Alter von 24 Jahren Künstlerin und trat mit Pferden auf. Sie zeigt Kunststücke auf Pferden und arbeitete 8 Jahre lang in einem Zirkus, bis sie ihren heutigen Mann kennenlernte und sesshaft wurde. Diese Leidenschaft erbte Tina von ihr. Tinas liebe zu Tieren und ganz besonders zu Pferde entstand in den Sommerferien in Polen. Sie war mit ihrer Familie jedes Jahr in den Ferien bei ihren Großeltern, die Oma brachte die Kinder auf ein Bauernhof auf dem sie Reitstunden bekamen, die Brüder hatte nie wirklich Lust zu reiten außer Tina . Also nahm die Oma irgendwann nur noch Tina zum Hof mit. Tina verbrachte jeden Tag bei den Pferden. Bis der Vater ihr dann auch Reitstunden bezahlte in Deutschland bezahlte. Seither reitet Tina. Tina hatte mit 21 ein Reitunfall und konnte 4 Jahre nicht mehr auf ein Pferd steigen aus Angst, doch durch eine Therapie entwickelte Tina sich wieder zu einer selbstbewussten Reitern. Für ist die Sicherheit beim Reiten sehr wichtig sie sieht und erkennt vorausschauend welche gefahren lauern auf strecken und verliert nicht die Kontrolle über ihr Pferd. Sie liebt ruhige und einsame Land Spaziergänge auf ihrem Pferd.
-
-##Identifizierung der Nutzungskontexte
-
-Die Identifizierung und Erstellung von Nutzungskontexten dient zur Ermittlung von Anforderungen der Benutzer. Zuvor sollen die User-Needs erarbeitet werden. Diese ergeben sich aus den  erzielten Ergebnissen der User-Profiles und den Personae. 
-
-###Reiter:
-+Pferd pflegen    
-+Pferd trainieren    
-+neue Ortschaften und Routen entdecken    
-+neue Freunde mit demselben Interesse kennenlernen    
-+neue Rittarten erlernen    
-
-###Reiter-Interessierte:
-+Reiten erlernen    
-+soziale Kontakte knüpfen     
-+mit Gleichgesinnten Unternehmungen durchführen    
-+Informationen erlangen    
-
-###Sponsoren:
-+für das eigene Unternehmen werben     
-+die Domäne unterstützen und fördern    
-
-Die Nutzungskontexte werden nun tabellarisch anhand der Aufgaben, des physischen und sozialen Umfelds und den Arbeitsmittel der Stakeholder ermittelt. 
-
-##Funktionalitäten
-Aus den Abschnitten 4.1, 4.2 und 4.3 analysiert und erfassten Bedürfnisse und Anforderungen der Benutzer sollen sich nun anschließend die Funktionalitäten des Systems ergeben. Diese sollen im späteren Verlauf in der technischen Realisierung umgesetzt werden, um eine benutzerzentrierte Gestaltung zu gewährleisten. 
-
-###Routenplaner
-
-Die Anwendung soll einen GPS-Tracker enthalten, welches dass Planen und Aufzeichnen von individuellen Routen ermöglicht. Die Routen sollen zusätzlich wichtige Informationen über die aktuelle Umgebung enthalten. Dies können beispielsweise ein Reithof sein, der bei einer Notwendigkeit des Reiters oder des Pferdes kurzfristig zu erreichen wäre. Die Routen sollen aktuelle Informationen über mögliche Eigenschaften oder Barrieren auf den Straßen oder Landwegen enthalten, sodass vorausschauend geplant werden kann. Die Eigenschaften sollen darstellen, ob es sich bei der Route um eine feste Ebene handelt, welche Distanz die Strecke aufweist oder ob es sich um einen Waldweg handelt. Die Routen sollen mit anderen Benutzer geteilt werden können.
-
-###Automatischer Erhalt von Wetterinformationen
-Die Anwendung soll außerdem dem Benutzer die aktuelle Wetterverhältnisse automatisch anzeigen und ihn über Unwetter informieren. Dementsprechend kann der Reiter, ohne vom Wetter überrascht zu werden, seine Route abbrechen oder aber auch weiter führen.
-
-###Kommunikationsschnittstellen
-
-Die Anwendung soll die Benutzer als Kommnikationsschnittstelle verbinden. Es soll die Kontaktierung untereinander ermöglichen, sodass ein Informationsaustausch stattfinden kann. Die Benutzer können sich dadurch gegenseitig an Informationen bereichern. Mit Informationen sind zum Beispiel Routeninformationen oder Erfahrungsberichte gemeint.
-
+Da das System an sich wenig Funktionalitäten und Komplexität aufweist, ist der Cognitive Walkthrough von Polson, Lewis nicht als Evaluationsmethodik geeignet.
 
 
 #Kommunikationsmodell
+
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%202/deskriptiv_neu%20-%20New%20Page.png)
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%202/präskriptives%20modell%20.png)
 
 Unter Betrachtung der Funktionen werden die Kommunikationsabläufe zwischen dem Nutzer und Funktionalitäten die in Anspruchgenommen werde. 
 
