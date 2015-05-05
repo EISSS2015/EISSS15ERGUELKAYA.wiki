@@ -188,6 +188,8 @@ Der Nachrichtenaustausch soll über die Schnittstelle Google Cloud Messagingreal
 
 #Architekturdiagramm
 
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%202/Architektur%20-%20New%20Page.png)
+
 Das Architekturdiagramm soll die Verteiltheit und die einzelnen Kommunikationsabläufe des Systems darstellen. Die Abbildung wurde anhand der erarbeiteten Funktionalitäten skizziert. Die Anwendungsnutzer unterscheiden sich nicht, da jeder Benutzer Zugriff auf alle Funktionalitäten haben, auch wenn beispielsweise Sponsoren nicht alle Funktionalitäten des Systems benötigen. 
 
 Aufgrund der Tatsache, dass die Mobilität der Reiter unterstützt werden soll,bietet sich uns die einzige Option einer mobilen Anwendung. Vielfältige Betriebssysteme bieten sich auf dem Markt zur Programmierung von mobilen Anwendungen an, unter Anderem Google Android, IOS, Windows Phone, Black-berry OS, Firefox OS uvm. Blackberry hat ihr Betriebssystem perfekt auf Business-Anwender abgestimmt. Zudem ist die Nutzung der E-Mail Dienste leistungsstark. Eingeschränkte Multimedia-Eigenschaften benachteiligen das Betriebssystem. Die Vorteile von BlackberryOS sind nicht für unser Projekt von Vorteil.
