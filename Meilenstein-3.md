@@ -1,5 +1,38 @@
 #Dokumentation der Proof-Of-Concepts
 
+##Dokumentation der Proof-Of-Concepts}
+
+###GPS Lokalisierung
+
+Die Lokalisierung des aktuellen Standorts in der Google Maps Karte ist von grosser Bedeutung für den Erfolg der Applikation. Durch den Erfolg dieses Proof-Of-Concepts soll die Implementierung der Google Maps Schnittstelle nicht mehr als Risiko zählen.
+
+Ziel des Proof-Of-Concepts ist die Erstellung der Google Maps Karte, welches den aktuellen Standort anzeigt.
+Die Programmierung erfordert die Registrierung eines API-Schlüssels auf der Google Developers Console [(2)](https://code.google.com/apis/console). Hierfür ist die Anmeldung mit dem Google Konto pflicht. Danach kann das Projekt erstellt werden und der Benutzer erhält den automatisch generierten API-Schlüssel. Dieser Schlüssel muss in der 'google-maps-api.xml' an die passende Stelle hinzugefügt werden.\newline
+
+![Datei 'google-maps-api.xml' mit dem generierten API-Schlüssel](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%202/Screenshots%20für%20die%20Dokumentation%20der%20POC's/Code1.png)
+
+Als nächstes werden vier Textviews in der 'activity maps.xml' Datei erstellt, mit jeweils einem Label und einem Textfeld für Breiten- und Längengrad für die GPS-Koordinaten. 
+
+![Ausschnitt aus der Datei 'activity maps.xml'](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%202/Screenshots%20für%20die%20Dokumentation%20der%20POC's/Code2.png)
+
+Um die Positionsdaten beziehen zu können, musste eine Verbindung mit einem Location-Provider hergestellt werden. Dies geschieht in der 'MapsActivity.java'. Erst werden die TextViews anhand der ID's abgerufen, die in der XML-Datei erstellt worden sind. Danach wird der Handle für den LocationManager abgerufen, der über den Code getSystemService(Context.LOCATION SERVICE) eine Verbindung mit dem LocationManager herstellt. Mit getLastKnownLocation("provider") wird dem LocationManager eine Anfrage nach dem aktuellen Standort gestellt, dessen Ergebnisse der Breiten- und Längengrad, die TextViews füllen.
+
+![OnCreate-Methode der Datei 'MapsActivity.java'](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%202/Screenshots%20für%20die%20Dokumentation%20der%20POC's/Code3.png)
+
+Da der Emulator keine GPS-Daten enthält, wurde die Ausführung lediglich auf einem mobilen Device durchgeführt. 
+
+![Anwendung in Ausführung](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%202/Screenshots%20für%20die%20Dokumentation%20der%20POC's/Screenshot_2015-05-05-23-30-00.png)
+
+**Testergebnisse**
+
+Die Anwendung sollte an 30 verschiedenen Standorten getestet werden, um sicher zu gehen, dass die Präzision der Standorte wahrhaftig sind. Dabei wurden die Standorte bis auf den Straßennamen genau getestet. Die Ergebnisse waren erfolgreich, sodass das Exit-Kriterium - Lokalisierung des aktuellen Standorts - erfüllt worden ist.
+
+Die Google Maps Schnittstelle sollte kein Risiko mehr darstellen.
+
+###Wetterdaten mit der GET-Methode abrufen
+
+###Kommunikation über Google Cloud Messaging
+
 #Mensch-Computer-Interaktion
 
 ##Benutzermodelle
@@ -8,7 +41,7 @@
 
 User Profiles stellen Charakterisierungen von Stakeholdern dar. Um die, in Meilenstein 2 identifizierten Stakeholder möglichst genau charakterisieren zu können benötigt man Merkmale. Im nächsten Abschnitt sollen detaillierte Charakterisierung der aufgelisteten Stakeholder Reiter, Reit-Interessierte und Sponsoren anhand von Merkmalen durchgeführt und ihre Ausprägung empirisch ermittelt oder geschätzt werden.
 
-Die Werte, die im Folgenden erfasst wurden, beziehen sich nur auf Deutschland und sind durch Interviews mit Zeynep M. (Reiterin), Watlozs (Reiterin) und den Statistiken der Webseite für Deutsche Reiterliche Vereinigung - Bundesverband für Pferdesport und Pferdezucht, zustande gekommen. Sind die Merkmale nicht aussagekräftig genug, können die User Profiles um verschiedene Merkmale ergänzt werden.
+Die Werte, die im Folgenden erfasst wurden, beziehen sich nur auf Deutschland und sind durch Interviews mit Zeynep M. (Reiterin), Watlozs (Reiterin) und den Statistiken der Webseite für Deutsche Reiterliche Vereinigung - Bundesverband für Pferdesport und Pferdezucht [(1)](http://www.pferd-aktuell.de/fn-service/zahlen--fakten/zahlen--fakten), zustande gekommen. Sind die Merkmale nicht aussagekräftig genug, können die User Profiles um verschiedene Merkmale ergänzt werden.
 
 **User Profile - Reiter**
 
