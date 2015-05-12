@@ -387,6 +387,7 @@ quantitativen und organisatorischen Anforderungen ermittelt.
 **3.1  Analyse der Erfordernis**
 
 **3.1.1  Smartphone mit Android Betriebssystem**
+
 Um die App nutzen zu können, benötigt der Nutzer einen Smartphone mit lauf-
 fähigem Android Betriebssystem. Da es für die jetzige Entwicklung, den Rah-
 men der Veranstaltung sprengen würde, wurde die Entwicklung eingeschränkt.
@@ -396,19 +397,32 @@ Tabletts)und Betriebssysteme wie IOS oder Windows festgehalten werden.
 **3.1.2  Funktionale Anforderungen**
 
 **F10 Standort erfassen**
-*F10.1automatische Standort anzeige
->Dem Reiter wird der aktuelle Standort auf einer Karte angezeigt.
+*F10.1automatische Standort anzeige*
+
+Dem Reiter wird der aktuelle Standort auf einer Karte angezeigt.
+
 **F10.2 manuelle Standort Erfassung**
+
 Der Reiter gibt sein Standort selbst ein.
+
 **F20 Route erstellen**
+
 **F20.1 Ziel eingeben**
+
 **F20.1.1Route starten**
+
 Dem Reiter werden Routen angezeigt, aus denen er eine starten kann.
+
 **F20.1.1.1 Route ändern**
+
 Während die Route läuft, kann der Reiter die Route ändern.
+
 **F20.1.1.2 Route löschen**
+
 Der Reiter kann seine aktuelle Route löschen.
+
 **F20.1.1.3 Route teilen**
+
 Man kann seine Route auf seinem Profil teilen.
 
 **F20.1.2 Route beenden**
