@@ -397,6 +397,7 @@ Tabletts)und Betriebssysteme wie IOS oder Windows festgehalten werden.
 **3.1.2  Funktionale Anforderungen**
 
 **F10 Standort erfassen**
+
 *F10.1 automatische Standort anzeige*
 
 Dem Reiter wird der aktuelle Standort auf einer Karte angezeigt.
@@ -429,7 +430,7 @@ Man kann seine Route auf seinem Profil teilen.
 
 
 
-*F30 Informationen lesen*
+**F30 Informationen lesen**
 
 *F30.1 Anzeige auf der Karte antippen*
 
@@ -449,7 +450,7 @@ Bei weiterem Interesse, kann der Reiter weitere Artikel lesen.
 
 Durch das verlassen der Artikel kehrt der Nutzer zurück zur Karte.
 
-*F40 Wetter Anzeige*
+**F40 Wetter Anzeige**
 
 *F40.1 Automatische Wetter Anzeige*
 Dem Reiter werden Wetterdaten angezeigt.
@@ -459,7 +460,7 @@ Dem Reiter werden Wetterdaten angezeigt.
 Dem Reiter werden bei Standort Änderungen die Wetterdaten auch dement-
 sprechend Aktualisiert angezeigt.
 
-*F50 Nachrichten an andere Nutzer senden/erhalten*
+**F50 Nachrichten an andere Nutzer senden/erhalten**
 
 *F50.1 Profil über die Karte aufrufen*
 
