@@ -380,75 +380,23 @@ Im folgenden werden die im Essential Use Case erstellten Aufgaben in Concrete Us
 
 **Analyse der Anforderungen**
 
-Im folgendem Abschnitt wird anhand aus der Analyse des Nutzungskontext resultierten Anforderungen der Nutzer an die Anwendung, die funktionalen, quantitativen und organisatorischen Anforderungen ermittelt.  
+Im folgendem Abschnitt wird anhand aus der Analyse des Nutzungskontext
+resultierten Anforderungen der Nutzer an die Anwendung, die funktionalen,
+quantitativen und organisatorischen Anforderungen ermittelt.
 
-**Analyse der Erfordernis**
+##3.1  Analyse der Erfordernis
 
-**Smartphone mit Android Betriebssystem**
+##3.1.1  Smartphone mit Android Betriebssystem
+Um die App nutzen zu können, benötigt der Nutzer einen Smartphone mit lauf-
+fähigem Android Betriebssystem. Da es für die jetzige Entwicklung, den Rah-
+men der Veranstaltung sprengen würde, wurde die Entwicklung eingeschränkt.
+Im Ausblick könnte die Realisierung auch für unterschiedliche Endgeräte(u.A.
+Tabletts)und Betriebssysteme wie IOS oder Windows festgehalten werden.
 
-Um die App nutzen zu können, benötigt der Nutzer einen Smartphone mit  lauffähigem Android Betriebssystem. Da es für die jetzige Entwicklung, den Rahmen der Veranstaltung sprengen würde, wurde die Entwicklung eingeschränkt. Im Ausblick könnte die Realisierung auch für unterschiedliche Endgeräte(u.A. Tabletts)und Betriebssysteme wie IOS oder Windows festgehalten werden. 
+##3.1.2  Funktionale Anforderungen
 
-**Funktionale Anforderungen**
-
-
-**F10 Standort erfassen**
-
-*  F10.1 automatische GPS erfassen
-*  F10.2 manuelle Standort Erfassung
-
-
-
-**F20 Route erstellen**
-
-*  F20.1.    Ziel eingeben
-*  F20.1.1.  Route starten
-*  F20.1.1.1 Route ändern
-*  F20.1.1.2 Route löschen
-*  F20.1.1.3 Route teilen 
-*  F20.1.2  Route beenden
-
-
-**F30 Informationen lesen**
-
-*  F30.1 Anzeige auf der Karte an tippen 
-*  F30.1.2 Artikel wird angezeigt 
-*  F30.1.3 Weiter Artikel lesen 
-*  F30.1.4 Artikel verlassen 
-
-
-
-**F40 Wetter Anzeige**
-
-*  F40.1 Automatische Wetter Anzeige     
-*  F40.1.1. Aktualisierung der Wetterdaten 
-
-
-
-**F50 Nachrichten an andere Nutzer senden/erhalten**
-
-*  F50.1 Profil über die Karte aufrufen    
-*  F50.1.1 Nachricht verfassen
-*  F50.1.1.2 Nachricht senden 
-*  F50.1.2 Nachricht erhalten 
-*  F50.1.2.1 Nachricht löschen
-*  F50.2 Profil verlassen
-
-
-**Qualitative Anforderungen**
-
-*  Q10 Präzise Standort Erfassung  
-*  Q20 Übersichtliche Karte
-*  Q30 Aktuelle Wetterdaten
-*  Q40 Schnelle Erfassung und Anzeige der Umgebung
-*  Q50 Geringer Akkuleistung
-*  Q60 Verständliche Darstellung von Informationen 
-*  Q70 Datensicherheit und Datenschutz 
-*  Q80 Leichte Kommunikation zu anderen Nutzern
-
-**Organisatorische Anfordeurngen**
-
-*  O.1  Genaue Wegbeschreibungen     
-*  O.2  Überblick der Umgebung
-*  O.3  Notfall Hilfe
-*  O.4  Kommunikation zu anderen Nutzern
-
+##F10 Standort erfassen
+•F10.1 automatische GPS erfassen
+Dem Reiter wird sein Standort auf einer Karte angezeigt.
+•F10.2 manuelle Standort Erfassung
+Der Reiter gibt den Standort selbst ein
