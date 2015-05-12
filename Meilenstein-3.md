@@ -405,7 +405,7 @@ Dem Reiter wird der aktuelle Standort auf einer Karte angezeigt.
 
 Der Reiter gibt sein Standort selbst ein.
 
-**F20 Route erstellen**
+*F20 Route erstellen*
 
 **F20.1 Ziel eingeben**
 
