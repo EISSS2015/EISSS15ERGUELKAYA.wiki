@@ -384,20 +384,20 @@ Im folgendem Abschnitt wird anhand aus der Analyse des Nutzungskontext
 resultierten Anforderungen der Nutzer an die Anwendung, die funktionalen,
 quantitativen und organisatorischen Anforderungen ermittelt.
 
-##3.1  Analyse der Erfordernis
+**3.1  Analyse der Erfordernis**
 
-#3.1.1  Smartphone mit Android Betriebssystem
+**3.1.1  Smartphone mit Android Betriebssystem**
 Um die App nutzen zu können, benötigt der Nutzer einen Smartphone mit lauf-
 fähigem Android Betriebssystem. Da es für die jetzige Entwicklung, den Rah-
 men der Veranstaltung sprengen würde, wurde die Entwicklung eingeschränkt.
 Im Ausblick könnte die Realisierung auch für unterschiedliche Endgeräte(u.A.
 Tabletts)und Betriebssysteme wie IOS oder Windows festgehalten werden.
 
-#3.1.2  Funktionale Anforderungen
+**3.1.2  Funktionale Anforderungen**
 
-#F10 Standort erfassen
+**F10 Standort erfassen**
 *F10.1automatische Standort anzeige
-Dem Reiter wird der aktuelle Standort auf einer Karte angezeigt.
+>Dem Reiter wird der aktuelle Standort auf einer Karte angezeigt.
 **F10.2 manuelle Standort Erfassung**
 Der Reiter gibt sein Standort selbst ein.
 **F20 Route erstellen**
