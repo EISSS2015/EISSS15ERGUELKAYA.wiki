@@ -397,32 +397,147 @@ Tabletts)und Betriebssysteme wie IOS oder Windows festgehalten werden.
 **3.1.2  Funktionale Anforderungen**
 
 **F10 Standort erfassen**
-*F10.1automatische Standort anzeige*
+*F10.1 automatische Standort anzeige*
 
 Dem Reiter wird der aktuelle Standort auf einer Karte angezeigt.
 
-**F10.2 manuelle Standort Erfassung**
+*F10.2 manuelle Standort Erfassung*
 
 Der Reiter gibt sein Standort selbst ein.
 
-*F20 Route erstellen*
+**F20 Route erstellen**
 
-**F20.1 Ziel eingeben**
+*F20.1 Ziel eingeben*
 
-**F20.1.1Route starten**
+*F20.1.1Route starten*
 
 Dem Reiter werden Routen angezeigt, aus denen er eine starten kann.
 
-**F20.1.1.1 Route ändern**
+*F20.1.1.1 Route ändern*
 
 Während die Route läuft, kann der Reiter die Route ändern.
 
-**F20.1.1.2 Route löschen**
+*F20.1.1.2 Route löschen*
 
 Der Reiter kann seine aktuelle Route löschen.
 
-**F20.1.1.3 Route teilen**
+*F20.1.1.3 Route teilen*
 
 Man kann seine Route auf seinem Profil teilen.
 
-**F20.1.2 Route beenden**
+*F20.1.2 Route beenden*
+
+
+
+*F30 Informationen lesen*
+
+*F30.1 Anzeige auf der Karte antippen*
+
+Stecknadeln auf der Karte erhalten Informationen zur Route die durch
+antippen abgerufen werden.
+
+*F30.1.2 Artikel wird angezeigt*
+
+Dem Reiter werden die Artikel angezeigt.
+
+*F30.1.3 Weiter Artikel lesen*
+
+Bei weiterem Interesse, kann der Reiter weitere Artikel lesen.
+
+
+*F30.1.4 Artikel verlassen*
+
+Durch das verlassen der Artikel kehrt der Nutzer zurück zur Karte.
+
+*F40 Wetter Anzeige*
+
+*F40.1 Automatische Wetter Anzeige*
+Dem Reiter werden Wetterdaten angezeigt.
+
+*F40.1.1 Aktualisierung der Wetterdaten*
+
+Dem Reiter werden bei Standort Änderungen die Wetterdaten auch dement-
+sprechend Aktualisiert angezeigt.
+
+*F50 Nachrichten an andere Nutzer senden/erhalten*
+
+*F50.1 Profil über die Karte aufrufen*
+
+Dem Reiter werden bekannte Nutzer, die die Route geteilt haben ange-
+zeigt. Der Reiter kann über die Karte andere Nutzer aufrufen.
+
+*F50.1.1 Nachricht verfassen*
+
+Auf den Profilen kann der Reiter Nachrichten an die Person verfassen.Der
+Reiter kann Fragen zur Route stellen.
+
+*F50.1.1.2 Nachricht senden*
+
+Nachrichten können an die Person gesendet werden.
+
+*F50.1.2 Nachricht erhalten*
+
+Der Reiter erhält Nachrichten von anderen Nutzern.
+
+*F50.1.2.1 Nachricht löschen*
+Alle Nachrichten müssen gelöscht werden können.
+
+*F50.2 Profil verlassen*
+
+**3.2.1  Qualitative Anforderungen**
+
+*Q10 Präzise Standort Erfassung*
+
+Dem Reiter muss eine präzise Standort Erfassung gewährleistet werden.
+
+
+*Q20 Übersichtliche Karte*
+
+Die Strecken und Wege müssen erkennbar und logisch sein.
+
+*Q30 Aktuelle Wetterdaten*
+
+*Q40 Schnelle Erfassung und anzeige der Umgebung*
+
+*Q50 Geringer Akkuleistung*
+
+*Q60 Verständliche Darstellung von Informationen*
+
+Klare Darstellung der Befugnisse über Strecken, Anzeige der Umwelt und
+der Strecken Unterscheidung mussen deutlich und verständliche sein.
+
+*Q70 Datensicherheit und Datenschutz*
+
+Die Daten der Nutzer dürfen nicht missbraucht und für andere Zwecken
+genutzt werde. Dem Nutzer muss die Geheimhaltung seiner Privatsphäre
+gewährleistet werden.
+
+*Q80 Leichte Kommunikation zu anderen Nutzern*
+
+ **3.2.2  Organisatorische Anfordeurnge**
+
+*O.1 Genaue Wegbeschreibungen*
+
+*O.2 Orientierung der Umgebung*
+
+Der Reiter sieht über die Karte was in seiner Umgebung alles Existiert.
+
+*O.3 Hilfe bei Änderungen der Umständen*
+
+Die Routen Umstände können sich jederzeit ändern(z.B. die Wetter Ver-
+hältnisse können sich ändern und der Reiter muss nach einer Unterkunft
+suchen).
+
+*O.4 Kommunikation zu anderen Nutzern*
+
+Anhand dem Austausch untereinander, können die Erfahrungen zum ei-
+genen Vorteil genutzt werden.
+
+**3.3  Fazit der Anforderungsanalyse**
+
+Anhand der Analyse erkennt man, dass der Hauptaugenmerk weiterhin auf der
+Routenplanung liegen muss. Die Route unterliegt den Bedürfnissen der Reiter.
+Die Nutzungsmotivation ist bei den unterschiedlichen Reitergruppen die gleiche,
+Sichere und Vorausschauende Routen zu erstellen und durchzuführen. Während
+der Route muss das System bei Änderungen flexibel bleiben und Änderungen
+zulassen.
