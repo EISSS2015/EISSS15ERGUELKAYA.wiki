@@ -77,11 +77,62 @@ Stakeholder werden als
 definiert. Dementsprechend werden zunächst die potentiellen Stakeholder aufgelistet, die für den Meilenstein 2 notwendigerweise erfasst werden müssen, um das Kommunikationsmodell qualitativ gestalten und erfassen zu können. Die Benutzermodellierung wird anschließend in Meilenstein 3 fortgesetzt. Nun zu den Stakeholdern:
 
 
-**Reiter** Reiter sollen die primären Benutzer des Systems darstellen. Sie sollen mit dem System direkt interagieren. Die Anwendung soll hauptsächlich zu ihrem Nutzen sein. Sie sollen alle Funktionalitäten des Systems nutzen können, weshalb die Gestaltung besonders zu ihrem Interesse geplant und vorgenommen werden sollte. 
+**Reiter** Der Stakeholder Reiter schließt alle Reiter ein, die seit mehreren Jahren reiten. Unter Anderem sind auch Trainer miteinbezogen. 
+Reiter sollen die primären Benutzer des Systems darstellen. Sie sollen mit dem System direkt interagieren. Die Anwendung soll hauptsächlich zu ihrem Nutzen sein. Sie sollen alle Funktionalitäten des Systems nutzen können, weshalb die Gestaltung besonders zu ihrem Interesse geplant und vorgenommen werden sollte. 
 
-**Reit-Interessierte** Hierbei handelt es sich um Benutzer, die Interesse an der selben Aktivität teilen. Reit-Interessierte Menschen stellen unsere sekundären Benutzer dar. Sie können die Anwendung zu sonstigen Zwecken nutzen, wie z.B interessenbedingt als Kommunikationsmittel. Selbstverständlich wird die eigentliche Funktionalität ihrerseits nicht nutzbar sein.
+**Reit-Interessierte** Hierbei handelt es sich um Reit-Interessierte, die Interesse an der selben Aktivität 'Reiten' teilen und es neu erlernen oder sich vor kurzem zum reiten entschlossen haben. Reit-Interessierte stellen unsere sekundären Benutzer dar. Sie können die Anwendung zu sonstigen Zwecken nutzen, wie z.B interessenbedingt als Informationsquelle und Kommunikationsmittel.
 
-**Sponsoren Durch die Anwendung könnten Sponsoren der Domäne Aufmerksamkeit erreichen. Die Anwendung soll nur auf den Reiter spezialisiert sein. Das bedeutet, dass Sponsoren nichts mit den Funktionalitäten der Anwendung anfangen können. Somit gelten sie als tertiäre Benutzer, die kein Interesse an dem System teilen, sondern als Zweckmäßigkeit nutzen können. 
+**Sponsoren** Der Stakeholder Sponsoren schließt Reit-Vereine, Veranstalter, Sponsoren und Höfe ein.
+Durch die Anwendung könnten sie innerhalb der Domäne Aufmerksamkeit erreichen. Die Anwendung soll nur auf den Reiter spezialisiert sein. Das bedeutet, dass Sponsoren nichts mit den Funktionalitäten der Anwendung anfangen können. Somit gelten sie als tertiäre Benutzer, die kein Interesse an dem System teilen, sondern als Zweckmäßigkeit nutzen können.
+
+
+###Stakeholder Refinement
+
+Als nächstes sollen unter Betrachtung der einzelnen Stakeholder, ihr Anrecht, Anspruch, Interesse, Erwartung sowie Erfordernis im Bezug auf das System erfasst werden. Die erfassten Informationen wurden teilweise durch die Gespräche mit den Real Users entnommen, die in der weiteren Dokumentation nochmals auftreten werden. Durch Einbinden von realen Benutzern wird die menschenzentrierte Gestaltung des Systems gefördert.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/IdentifizierungReiter.png)
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/IdentifizierungReitInteressierte.png)
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/IdentifizierungSponsoren.png)
+
+###Identifizierung des Nutzungskontexts
+
+Die Identifizierung und Erstellung von Nutzungskontexten dient zur Ermittlung von Anforderungen der Benutzer. Zuvor sollen die User-Needs erarbeitet werden. Diese ergeben sich aus den  erzielten Ergebnissen der User-Profiles, den Personae, der Szenarien und den Use Cases. 
+
+**Reiter:**
+
+* Pferd pflegen
+
+* Pferd trainieren
+
+* neue Ortschaften und Routen entdecken
+
+* neue Freunde mit demselben Interesse kennenlernen
+
+* neue Rittarten erlernen
+
+
+**Reit-Interessierte**
+
+* Reiten erlernen
+
+* soziale Kontakte knüpfen
+
+* mit Gleichgesinnten Unternehmungen durchführen
+
+* Informationen erlangen
+
+**Sponsoren**
+
+* für das eigene Unternehmen werben
+
+* die Domäne unterstützen und fördern
+
+
+Die Nutzungskontexte werden nun tabellarisch anhand der Aufgaben, des physischen und sozialen Umfelds und den Arbeitsmittel der Stakeholder ermittelt.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/Identifizierung%20des%20Nutzungskontexts.png)
 
 
 ###User Profiles
@@ -93,9 +144,13 @@ Die User Profiles wurden in folgende Gruppierungen aufgesplitten:
 
 
 * Erfahrene und Profi-Reiter
+
 * Amateur-Reiter
+
 * Anfänger
+
 * Reit-Interessierte
+
 * Sponsoren
 
 
@@ -286,6 +341,10 @@ Rudolf Grün ist 65 Jahre alt und lebt in München. Er lebt mit seiner Frau und 
 
 ###Szenarien
 
+**Deskriptive Szenarien**
+
+Um die Anforderung von Benutzer an das System genauer zu beschreiben  wurden Szenarien erstellt die zunächst einmal die Situationen ohne und dann mit System schildern.
+
 **Szenario 1: Frida möchte eine neue Route entdecken**
 
 Frida geht wie jeden Sonntag morgens um acht Uhr in den Stahl um ihr Pferd zu pflegen. Die Pflege ihres Pferdes nimmt meistens eine Stunde bis zwei Stunden in Anspruch. Erst mal Füttern dann Bürsten und Hufen reinigen. Am Samstag hat sich Frida am Abend spontan für eine neue Strecken entschieden sie möchte diesmal was neues Entdecken. Sie hat am Freitag auf der Arbeit von einem Kollegen der Fotograf ist, erfahren das es einen schönen Aussichtspunkt 30 km entfernt von dem Reiterhof gibt.
@@ -297,6 +356,15 @@ Frida hat eine Karte mitgenommen um den Weg zum Aussichtspunkt über geeignete R
 
 Der Nutzer wird im Laufe der Route immer wieder von Hindernissen überrascht und muss dementsprechend die Routenplanung ändern. Diese kann zur Folge haben, dass das Tier und der Reiter überfordert wären und gefährliche Situationen nicht meiden könnten.
 
+**Claim Analyse:**
+
+* keine übersichtliche Gefahreneinschätzung
+
+* unerwartete Hindernisse
+
+* Änderungen der Planung
+
+
 **Szenario 2: Michael will einen problemlosen Ritt im Wald vornehmen**
 
 Michael hatte eine anstrengende Woche in seinem Job. Und möchte an seinem freien Tag mit seinem Pferd durch den Wald spazieren. Michael macht sein Pferd fertig und reitet los. Er kennt alle Wege um sein Anwesen herum und macht sich nicht weiter Gedanken über seine Route. Er plant ein kleinen zwischen Stopp und hat deshalb noch Proviant mit. Er kennt alle verbotenen Wege und geht deshalb die gewohnte Strecken von ihm. Nach einer Stunde entscheidet sich Michael spontan die Route zu ändern um neue Teile des Waldes zu entdecken. Er reitet immer mehr in den Wald hinein und merkt nicht wie spät es geworden ist. Als er dann, an einem Fluss das Ende der Strecke erkennt muss er umdrehen. Beim Blick in dem Himmel merkt er, dass ein Unwetter aufzieht und es gleich anfängt zu regnen. Michaels Pferd hat panische Angst vor Gewittern und er weiß das er die Strecke nicht rechtzeitig vor dem Gewitter schaffen kann. Also versucht Michael aus dem Wald zu kommen, um seine Frau anzurufen, die ihn und sein Pferd abholen soll. Michael muss Passanten Fragen wo er ist um seiner Frau sein genauen Standort zu sagen. Michael geht mit seinem Pferd zu einem umliegenden Reiterhof und kommt dort erst mal ins trockene seine Frau war nach zwei Stunden erst da um die zwei abzuholen. 
@@ -305,6 +373,15 @@ Michael hatte eine anstrengende Woche in seinem Job. Und möchte an seinem freie
 
 Bei wechselhaftem Wetter ist der Reiter und sein Pferd im Freien ausgeliefert und hat meistens nicht die Möglichkeit bei längeren Entfernungen rechtzeitig Schutz zu bekommen. 
 In den, für den Reiter unbekannten Regionen, gibt es im Wald oder an Straßen wenig Orientierungspunkte für die Umgebung. 
+
+**Claim Analyse:**
+* Überraschende Änderung der Wetterlage
+
+* Keine ausreichende Beschilderungen in Wäldern
+
+* Fremde Umgebungen ohne Orientierungshilfen
+
+* Wetter
 
 
 **Szenario 3: Anke möchte reiten lernen**
@@ -315,230 +392,160 @@ Anke hat sich im Internet mehrere Reiterhöfe in der Umgebung rausgesucht um Rei
 
 Wenn Anfänger und Reit-Intressierte   Informationen einholen möchten. Werden Sie von mehreren Informationsquellen überflutetet. Diese vielen Quellen müssen sie vergleichen und ihren Bedürfnissen nach einordnen, dies nimmt sehr viel Zeit und Motivation in Anspruch.
 
+**Claim Analyse:**
 
-###Identifizierung der Nutzungskontexte
+* Zu viele allgmeine Informationen
 
-Die Identifizierung und Erstellung von Nutzungskontexten dient zur Ermittlung von Anforderungen der Benutzer. Zuvor sollten die User-Needs erarbeitet werden. Diese ergeben sich aus den erzielten Ergebnissen der User-Profiles, den Personae, der Szenarien und den Use Cases, die bereits erstellt wurden. 
+* Überforderung durch die viele neue Information
 
-**Reiter:**
-
-*  Pferd pflegen
-*  Pferd trainieren
-*  neue Ortschaften und Routen entdecken
-*  neue Freunde mit demselben Interesse kennenlernen
-*  neue Rittarten erlernen
-
-
-**Reiter-Interessierte:**
-
-*  Reiten erlernen
-*  soziale Kontakte knüpfen
-*  mit Gleichgesinnten Unternehmungen durchführen
-*  Informationen erlangen
-
-
-**Sponsoren:**
-
-*  für das eigene Unternehmen werben
-*  die Domäne unterstützen und fördern
+* Gruppenkurse erleichtern den Einstieg in die Domäne
 
 
 
-Die Nutzungskontexte werden nun tabellarisch anhand der Aufgaben, des physischen und sozialen Umfelds und den Arbeitsmittel der Stakeholder ermittelt.
+**Präskriptive Szenarien**
 
 
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/IdentifizierungdesNutzungskontexts.png)
+**Szenario 4: Tina möchte Informationen**
+
+Tina hat eine Woche Urlaub und möchte mit ihrem Pferd in den Schwarzwald, um sich dort zu erholen. Den Transport hat sie auch schon arrangiert. Bevor sie dort hin fährt, möchte Tina ein paar Tage vorab, sich über die Umgebung informieren und sich Strecken anschauen die sie mit ihrem Pferd reiten kann. Außerdem möchte sie wissen wo es Rastplätze und Sehenswürdigkeit in der Region gibt. Sie hat die Anwendung neu auf ihrem Android Smartphone möchte aber erst mal gucken was es im Internet dazu gibt, weil sie noch bisschen skeptisch ist und sie sich nicht auf die Anwendung verfallen möchte. Sie findet im Internet nach 3 Stunden all die gewünschten Informationen, nach denen sie gesucht hat. Sie hat mehrere Quellen mit einander verglichen um alles zu Planen. Danach nimmt sie ihr Handy und gibt die gewünschten Informationen ein.Sie erhält alle ihre Informationen und Routen innerhalb kürzester Zeit und glaubt nicht wie schnell es ging. Sie vergleicht die Informationen mit ihren eigenen und erkennt, dass der Aufwand umsonst war. Ein paar Tage später tritt Tina mit ihrem Pferd die Reise an und sie kann es nicht erwarten die App im freiem auf dem Pferd zu testen.
+
+**Analyse des Szenarios:**
+Die Reiter brauchen schnelle und präzise Informationen. Die Reiter haben unterschiedliche Anforderungen und brauchen deshalb Routen die ihren Bedürfnissen angepasste sind. Aus dieser Funktionalität und effizienten Nutzung haben die Reiter eine Sicherheit, diese steigert die Motivation die Anwendung zu nutzen erspart ihnen Zeit und kosten.
 
 
+**Claim Analyse:**
+
+* Erhalt von genauen Informationen zu Individuellen Bedürfnissen
+
+* Orientierungshilfe in fremden Orten
+
+* Erhalt von aktuelle Veränderungen
+
+
+**Szenario 5: Zeynep möchte eine neue Route entdecken*
+
+Zeynep hat letzte Woche von der neuen Reiterapp gehört. Heute möchte sie diese testen. Dafür hat Zeynep ein Ziel eingegeben, an den sie selbst noch nicht geritten ist.Zeynep gibt alle Kriterien für ihre Route ein. Sie möchte durch den Wald reiten und dabei so wenig wie möglich Straße und Hindernisse auf der Strecke haben. Sie möchte im schnelle Tempo reiten und nach 2 Stunden wieder zurück sein. Zeynep bekommt über Kopfhörer Anweisungen zum Routen verlauf. Sie reitet los und hält nach 30 Minuten an um was zu essen sie setzt die Kopfhörer ab und ließt während dessen Informationen zur Route. Über die Umgebungsdarstelunng auf der Karte sieht sie was in der nähe alles an Sehenswürdigkeiten und Rastplätzen sind. Nach 15 Minuten möchte sie weiter reiten und lässt die Route fortsetzten. Zeynep reitet schnell und sieht nicht das bald unmittelbar ein Abhang kommt, sie bekommt eine Warnmeldung über die Kopfhörer und verringert noch rechtzeitig die Geschwindigkeit. Zeynep freut sich darüber das nichts passiert ist. Nach einer Stunde ist Zeynep mit ihrem Pferd am Ziel angekommen. Auf dem Weg zurück bekommt Zeynep die Meldung, dass gleich es stark regnen wird und sie es nicht schaffen könnte rechtzeitig am Ziel anzukommen, deshalb bekommt sie Reiterhöfe in der Umgebung angezeigt, wo sie sich und ihr Pferd in Sicherheit bringen kann. Zeynep nutzt diese Meldung und lässt sich zu einem nahe gelegenem Reiterhof führen. Dort angekommen sieht sie, dass noch andere Reiter dort sind.Die Besitzer der Reiterhof bieten ihr ein Stellplatz im Stall an und was warmes zutrinken. Während sie darauf warten, dass der Regen aufhört, kommt Zeynep mit anderen Reiter ins Gespräch und sie berichten über die neuen Erfahrung mit der Reiterapp.
+
+**Analyse des Szenarios:**
+
+Die Reiter brauchen eine gute und erfahren Strecken Kenntnisse um sich und ihr Pferd in keine Gefahr zu bringen. Durch die Reiterapp können Gefahren vorausschauend umgangen werden ohne die Strecke vorher kennen zu können. Die Reiter haben die Möglichkeit andere Reiter zutreffen.Und über die Reiterapp  Erfahrungen auszutauschen sie haben die Möglichkeit von den Erfahrungen  zu
+profitieren.
+
+
+**Claim Analyse:**
+
+* Erhalt von Gefahrenmeldungen
+
+* Alternative Lösungsvorschläge bei ändernden Wetterverhältnissen
+
+* Leichte Planung an fremden Ortschaften
+
+* Vorausschauende Orientierungshilfe
+
+##Anforderungen
+
+###Analyse der Anforderungen
+
+Im folgendem Abschnitt wird anhand aus der Analyse des Nutzungskontext resultierten Anforderungen der Nutzer an die Anwendung, die funktionalen, quantitativen und organisatorischen Anforderungen ermittelt. 
+
+###Analyse der Erfordernisse
+
+###Smartphone mit Android Betriebssystem
+
+Um die App nutzen zu können, benötigt jeder der Nutzer einen Smartphone mit lauffähigem Android Betriebssystem. Da es für die jetzige Entwicklung, den Rahmen der Veranstaltung sprengen würde, wurde die Entwicklung eingeschränkt. Im Ausblick könnte die Realisierung auch für unterschiedliche Endgeräte(unter Anderem Tabletts) und Betriebssysteme wie IOS oder Windows festgehalten werden.
+
+Um Unstimmigkeiten im Bezug auf Ausdrücke und Fachwörter in dem Abschnitt 'Anforderungen' vermeiden zu können wird ein Glossar angelegt. Es sollen grundlegende Begriffe in kurzform definiert werden. Dadurch können die Anforderungen eindeutig nachvollzogen werden.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/Glosaar.png)
+
+###Funktionale Anforderungen
+
+* **F10 Routen erstellen**
+
+Die ReiterApp muss Reitern vordefinierte Kriterien zur Eingabe bereitstellen(z.B. Zeit,Ziel) anhand dieser werden individuelle Routen gestaltet.
+
+* **F20 Umgebungsinformationen anzeigen**
+
+Die ReiterApp muss dem Reiter Informationen(z.B. umliegende Reiterhöfe, Rastplätze) automatisch zur Route auf der Karte anzeigen.
+
+* **F30 Kommunikation zu anderen Nutzern**
+
+Die ReiterApp sollte es ermöglichen mit anderen Nutzer zu kommunizieren um Erfahrungen auszutauschen.
+
+* **F40 Wetter Anzeige**
+
+Die ReiterApp muss aktuelle Wetterdaten bereitstellen und anzeigen.
+
+* **F50 Erstellte Routen verändern**
+
+Die ReiterApp muss dem Reiter das ändern von Routen gestatten.
+
+
+###Organisatorische Anforderungen
+
+* **O10 Datenschutz und Privatsphäre**
+
+Die Standorte der Nutzer dürfen nicht an unbefugte oder an dritte Personen weitergegeben werden.
+
+* **O20 Erfassung der Standorte**
+
+Das System muss über GPS Koordinaten die Standorte der Nutzer erfasst.
+
+* **O30 Geringer Akkuleistung**
+
+Bei der Nutzung der ReiterApp muss die Akkuleistung möglichst gering sein.
+
+* **O40 Sicherheit und Befugnis**
+
+Die ReiterApp darf keine unbefugten Straße und Wege auf der Route anzeigen, die für Reiter mit Pferd verboten sind.
+
+
+###Qualitative Anforderungen
+
+* **Q10 Aktualität**
+
+Dem Nutzer dürfen nur aktuelle Informationen angezeigt werden.
+
+* **Q20 Stabilität**
+
+Das System darf nicht abstürzen oder den Prozess abbrechen.
+
+
+Jede einzelne Anforderung ist wichtig für das resultierende Endergebnis. Jedoch sollten die Anforderungen priorisiert werden, um einen subjektiven Grad der Wichtigkeit im Bezug auf das Projekt und des Systems zu erhalten, die im fortlaufenden Projekt als Entscheidungsmaß dienen kann. Hierfür gilt:
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/PrioAnforderung.png)
+
+###Fazit der Anforderungsanalyse
+
+Anhand der Analyse erkennt man, dass der Hauptaugenmerk weiterhin auf der Routenplanung liegen muss. Die Route  unterliegt den Bedürfnissen der Reiter. Die Nutzungsmotivation ist bei den unterschiedlichen Reitergruppen die gleiche, Sichere und vorausschauende Routen zu erstellen und durchzuführen. Während der Route muss das System bei Änderungen flexibel bleiben und Änderungen zulassen.
 
 ##Benutzungsmodelle
 
-Die Benutzungsmodellierung ist wichtig für die Gebrauchstauglichkeit des Systems, da der Design hauptsächlich auf der Benutzungsmodellierung aufbaut. Es besteht die Möglichkeit, dass das System ein hervorragendes User Interface bietet. Jedoch nützt dies nicht viel, wenn das System den Aufgaben des Anwenders nicht gerecht wird. Deshalb ist die Benutzungsschnittstelle ein wesentlicher Faktor für die prototypische Umsetzung des Endprodukts.
+Die Benutzungsmodellierung ist wichtig für die Gebrauchstauglichkeit des Systems, da das Design hauptsächlich auf der Benutzungsmodellierung aufbaut. Es besteht die Möglichkeit, dass das System ein hervorragendes User Interface bietet. Jedoch nützt dies nicht viel, wenn das System den Aufgaben des Anwenders nicht gerecht wird. Deshalb ist die Benutzungsschnittstelle ein wesentlicher Faktor für die prototypische Umsetzung des Endprodukts.
 
 Es sind verschiedene Alternativ-Methoden zur Arbeitsermittlung vorhanden. Mit den Task Scenarios werden narrative Beschreibungen der Benutzer-Aufgaben erfasst.  Jedoch ist dies für den Verlauf des Projekts nicht von grosser Bedeutung, da das System keine all zu komplexe Benutzung aufweist. Die Karten werden automatisch geöffnet und die Wetterdaten sind durch eine einfache Eingabe des Ortes aufrufbar.
 
 
 ###Essential Use Cases
 
-Der Essential Use Case nach Constantine und Lockwood analysiert auf der einen Seite die abstrakte Sicht des Benutzers und auf der Anderen Seite die Forderung des Systems an den Benutzer. Die erstellten Essential Use Cases werden im weiteren Verlauf mit Concrete Use Cases präzisiert. Die Concrete Use Cases beschreiben die Aufgaben der Benutzer mit dem System. Das wichtige ist hierbei die Präzision der Beschreibung. Um ein benutzergerechtes Endsystem zu liefern, die die Anforderungen des Benutzers erfüllt, ist das Essential Use Case und das Concrete Use Case eine optimale Wahl zur Arbeitsermittlung.
+Der Essential Use Case nach Constantine und Lockwood analysiert auf der einen Seite die abstrakte Sicht des Benutzers und auf der Anderen Seite die Antwort des Systems an den Benutzer. Die technische Sicht wird hier nicht betrachtet. Die erstellten Essential Use Cases werden im weiteren Verlauf mit Concrete Use Cases präzisiert. Die Concrete Use Cases beschreiben die Aufgaben der Benutzer mit dem System. Das wichtige ist hierbei die Präzision der Beschreibung. Um ein benutzergerechtes Endsystem zu liefern, die die Anforderungen des Benutzers erfüllt, ist das Essential Use Case und das Concrete Use Case eine optimale Wahl zur Arbeitsermittlung.
+Zu jeder funktionalen Anforderung soll ein Essential Use Case erfasst werden, welches wiederrum in Concrete Use Cases unterteilt wird. Welches Essential Use Case welcher funktionalen Anforderung angehört, kann vom Untertitel des jeweiligen Essential Use Cases entnommen werden.
 
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/EUS1.png)
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/EssentialUseCase.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/EUS2.png)
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/EUS3.png)
 
 ###Concrete Use Cases
 
-Im folgenden werden die im Essential Use Case erstellten Aufgaben in Concrete Use Cases unterteilt. Dadurch sollen die einzelnen Benutzer-Aufgaben präzisiert werden.
+Im folgenden werden die in den Essential Use Cases erstellten Aufgaben in Concrete Use Cases verfeinert. Dadurch sollen die einzelnen Benutzer-Aufgaben präzisiert werden. Im Gegensatz zu den Essential Use Cases wird hier die technische Sicht betrachtet. Wie bei den Essential Use Cases kann auch hier aus den Untertiteln entnommen werden, welcher Concrete Use Case, welchem Essential Use Case beziehungsweise, welcher funktionalen Anforderung angehört.
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/ConcreteUseCase1.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/CUC1.png)
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/ConcreteUseCase2.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/CUC2.png)
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/ConcreteUseCase3.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/CUC3.png)
 
-##Anforderungen
-
-**Analyse der Anforderungen**
-
-Im folgendem Abschnitt wird anhand aus der Analyse des Nutzungskontext
-resultierten Anforderungen der Nutzer an die Anwendung, die funktionalen,
-quantitativen und organisatorischen Anforderungen ermittelt.
-
-**3.1  Analyse der Erfordernis**
-
-**3.1.1  Smartphone mit Android Betriebssystem**
-
-Um die App nutzen zu können, benötigt der Nutzer einen Smartphone mit lauf-
-fähigem Android Betriebssystem. Da es für die jetzige Entwicklung, den Rah-
-men der Veranstaltung sprengen würde, wurde die Entwicklung eingeschränkt.
-Im Ausblick könnte die Realisierung auch für unterschiedliche Endgeräte(u.A.
-Tabletts)und Betriebssysteme wie IOS oder Windows festgehalten werden.
-
-**3.1.2  Funktionale Anforderungen**
-
-**F10 Standort erfassen**
-
-*F10.1 automatische Standort anzeige*
-
-Dem Reiter wird der aktuelle Standort auf einer Karte angezeigt.
-
-*F10.2 manuelle Standort Erfassung*
-
-Der Reiter gibt sein Standort selbst ein.
-
-**F20 Route erstellen**
-
-*F20.1 Ziel eingeben*
-
-*F20.1.1Route starten*
-
-Dem Reiter werden Routen angezeigt, aus denen er eine starten kann.
-
-*F20.1.1.1 Route ändern*
-
-Während die Route läuft, kann der Reiter die Route ändern.
-
-*F20.1.1.2 Route löschen*
-
-Der Reiter kann seine aktuelle Route löschen.
-
-*F20.1.1.3 Route teilen*
-
-Man kann seine Route auf seinem Profil teilen.
-
-*F20.1.2 Route beenden*
-
-
-
-**F30 Informationen lesen**
-
-*F30.1 Anzeige auf der Karte antippen*
-
-Stecknadeln auf der Karte erhalten Informationen zur Route die durch
-antippen abgerufen werden.
-
-*F30.1.2 Artikel wird angezeigt*
-
-Dem Reiter werden die Artikel angezeigt.
-
-*F30.1.3 Weiter Artikel lesen*
-
-Bei weiterem Interesse, kann der Reiter weitere Artikel lesen.
-
-
-*F30.1.4 Artikel verlassen*
-
-Durch das verlassen der Artikel kehrt der Nutzer zurück zur Karte.
-
-**F40 Wetter Anzeige**
-
-*F40.1 Automatische Wetter Anzeige*
-Dem Reiter werden Wetterdaten angezeigt.
-
-*F40.1.1 Aktualisierung der Wetterdaten*
-
-Dem Reiter werden bei Standort Änderungen die Wetterdaten auch dement-
-sprechend Aktualisiert angezeigt.
-
-**F50 Nachrichten an andere Nutzer senden/erhalten**
-
-*F50.1 Profil über die Karte aufrufen*
-
-Dem Reiter werden bekannte Nutzer, die die Route geteilt haben ange-
-zeigt. Der Reiter kann über die Karte andere Nutzer aufrufen.
-
-*F50.1.1 Nachricht verfassen*
-
-Auf den Profilen kann der Reiter Nachrichten an die Person verfassen.Der
-Reiter kann Fragen zur Route stellen.
-
-*F50.1.1.2 Nachricht senden*
-
-Nachrichten können an die Person gesendet werden.
-
-*F50.1.2 Nachricht erhalten*
-
-Der Reiter erhält Nachrichten von anderen Nutzern.
-
-*F50.1.2.1 Nachricht löschen*
-Alle Nachrichten müssen gelöscht werden können.
-
-*F50.2 Profil verlassen*
-
-**3.2.1  Qualitative Anforderungen**
-
-*Q10 Präzise Standort Erfassung*
-
-Dem Reiter muss eine präzise Standort Erfassung gewährleistet werden.
-
-
-*Q20 Übersichtliche Karte*
-
-Die Strecken und Wege müssen erkennbar und logisch sein.
-
-*Q30 Aktuelle Wetterdaten*
-
-*Q40 Schnelle Erfassung und anzeige der Umgebung*
-
-*Q50 Geringer Akkuleistung*
-
-*Q60 Verständliche Darstellung von Informationen*
-
-Klare Darstellung der Befugnisse über Strecken, Anzeige der Umwelt und
-der Strecken Unterscheidung mussen deutlich und verständliche sein.
-
-*Q70 Datensicherheit und Datenschutz*
-
-Die Daten der Nutzer dürfen nicht missbraucht und für andere Zwecken
-genutzt werde. Dem Nutzer muss die Geheimhaltung seiner Privatsphäre
-gewährleistet werden.
-
-*Q80 Leichte Kommunikation zu anderen Nutzern*
-
- **3.2.2  Organisatorische Anfordeurnge**
-
-*O.1 Genaue Wegbeschreibungen*
-
-*O.2 Orientierung der Umgebung*
-
-Der Reiter sieht über die Karte was in seiner Umgebung alles Existiert.
-
-*O.3 Hilfe bei Änderungen der Umständen*
-
-Die Routen Umstände können sich jederzeit ändern(z.B. die Wetter Ver-
-hältnisse können sich ändern und der Reiter muss nach einer Unterkunft
-suchen).
-
-*O.4 Kommunikation zu anderen Nutzern*
-
-Anhand dem Austausch untereinander, können die Erfahrungen zum ei-
-genen Vorteil genutzt werden.
-
-**3.3  Fazit der Anforderungsanalyse**
-
-Anhand der Analyse erkennt man, dass der Hauptaugenmerk weiterhin auf der
-Routenplanung liegen muss. Die Route unterliegt den Bedürfnissen der Reiter.
-Die Nutzungsmotivation ist bei den unterschiedlichen Reitergruppen die gleiche,
-Sichere und Vorausschauende Routen zu erstellen und durchzuführen. Während
-der Route muss das System bei Änderungen flexibel bleiben und Änderungen
-zulassen.
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/CUC4.png)
