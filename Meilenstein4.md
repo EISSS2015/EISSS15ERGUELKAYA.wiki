@@ -69,7 +69,7 @@ Die Profil ressource enthält alle Profil angaben eines Users. Dabei kann jeder 
 
 * Veröffentlichte Routen
 
-**Einsatz: **Erstellung eines Profil,ändern von Angaben, löschen des Accounts
+**Einsatz:** Erstellung eines Profil,ändern von Angaben, löschen des Accounts
 
 **URI:** UserID/ProfilID
 
