@@ -45,5 +45,164 @@ Die Tabelle 1 soll eine einfache Strukturierung des XML-Schemas darstellen. Es s
 
 ![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/ERModell001.png)
 
-Das-Entity-Relationship-Modell dient zur Modellierung von Daten. Dabei werden technische Aspekte nicht berücksichtigt. Das ER-Diagramm besteht hauptsächlich aus den Entitäten, den Attributen und den Beziehungstypen. Bei Attributen handelt es sich um die Eigenschaften von Entitäten. Die Entitäten sind durch Beziehungstypen miteinander verbunden.
-Die gesamte Datenmodellierung der Applikation soll durch ein Entity-Relationship-Diagramm verdeutlicht werden. Die Entität 'User' hat beispielsweise die Attribute 'User id', 'Name', 'E-Mail', 'Passwort' und kann die Entität 'Karte' aufrufen, die die Attribute 'Geodaten', 'Umgebene Reiterhöfe' und 'Rastplätze' enthält. Durch die Modellierung soll dargestellt werden, welche Entitäten vorhanden sind und wie diese in Zusammenhang stehen.
+Das-Entity-Relationship-Modell dient zur Modellierung von Daten. Dabei werden technische Aspekte nicht berücksichtigt. Das ER-Diagramm besteht hauptsächlich aus den Entitäten, den Attributen und den Beziehungstypen. Bei Attributen handelt es sich um die Eigenschaften von Entitäten. Die Entitäten sind durch Beziehungstypen miteinander verbunden.[(2)](http://de.wikipedia.org/wiki/Entity-Relationship-Modell)****
+Die gesamte Datenmodellierung der Applikation soll durch ein Entity-Relationship-Diagramm verdeutlicht werden. Die Entität 'User' hat beispielsweise die Attribute **'User id', 'Name', 'E-Mail', 'Passwort'** und kann die Entität **'Karte'** aufrufen, die die Attribute 'Geodaten', 'Umgebene Reiterhöfe' und 'Rastplätze' enthält. Durch die Modellierung soll dargestellt werden, welche Entitäten vorhanden sind und wie diese in Zusammenhang stehen.
+
+#WBA-Modellierung
+
+##Ressourcen
+
+###Profil
+
+Die Profil ressource enthält alle Profil angaben eines Users. Dabei kann jeder Nutzer das eigene Profil erstellen, ändern, erweitern und löschen. Das Profil beinhaltet Texte, ein Profilbild und veröffentlichte Routen.
+Über das Profil kann jeder User an andere User Nachrichten schreiben und erhalten. Jedes mal wenn der Nutzer eine Route erstellt erhält dieser anliegende Routen von anderen Nutzern. Somit kann er über die Verlinkung auf der Karte die Profile aufrufen und in Kontakt treten um weiter Informationen zu erhalten oder Erfahrungen auszutauschen.
+
+**Methoden: **GET,PUT,POST,DELETE
+
+**Attribute:**
+
+* Name
+
+* Status
+
+* Profilbild
+
+* Veröffentlichte Routen
+
+**Einsatz: **Erstellung eines Profil,ändern von Angaben, löschen des Accounts
+
+**URI:** UserID/ProfilID
+
+
+###Karte
+
+Die Ressource Karte erlaubt das anzeigen und aufrufen von Standorten auf einer Karte. Der Nutzer hat dabei die Möglichkeit über diese Anzeige Routen zu erstellen. Auf der Karte erkennt der Nutzer die Umgebung und kann sich anhand dieser orientieren. die auf der Karte angezeigten Icons sind beinhalten Informationen und können übers Display  an getippten werden. Sie erhalten damit Texte oder die Nutzer können sich an den Punkt navigier lassen.
+
+**Methoden:** GET,POST
+
+**Attribute:**
+
+* Geodaten
+
+* Umgebungsinformationen
+
+* Straßennamen
+
+* Wege
+
+**Einsatz:** Anzeige der aktuellen Position auf einer Karte,navigieren zu einem bestimmten Punkt, abrufen von Informationen zur Umgebung, Umgebung auf einer Karte anzeigen lassen
+
+**URI:** UserID/KarteId
+
+###Nachricht
+
+Die Nachricht Ressource repräsentiert die einzelne Mitteilung die ein Nutzer von einem Nutzer als Text bekommt. Möchte eine Nutzer einem anderen Nutzer etwas mitteilen kann er die übers Profil des jeweiligen. Eine Nachricht kann abgerufen, erstellt und gelöscht werden. 
+
+**Methoden:** GET,POST,DELETE
+
+**Attribute:**
+
+* Sender
+
+* Absender
+
+* Inhalt
+
+* Uhrzeit
+
+**Einsatz:** Nachricht lesen,schreiben,löschen
+
+**URI:**nachrichtenlisteID/nachrichtID
+
+
+###Wetter
+
+Die Ressource Wetter beinhaltet den dienst der aktuelle Wetterlage angibt. Dabei werden diese über Query-Parameter gefiltert.Der User hat die Möglichkeit zu jedem Ort sich die Wetterdaten anzeigen zulassen. Weiterhin kann der Nutzer Vorhersage in Stunden anzeigen lassen. 
+
+**Methoden:** GET
+
+**Einsatz:** Abrufen von Wetterdaten, Filterung nach Temperatur,Nierderschlag und Windgeschwindigkeit,Land,Bewölkung
+
+**Query-Parameter:** Temperatur=[Celsius], Niederschlag=[prozent],Windgeschwindigkeit=[km/h], Land=[Land],Bewölkung=[xy]
+
+**URI:** UserID/WetterID
+
+###Ressourcentabelle
+
+In der folgenden Tabelle werden die ermittelten Ressourcen mit der angewendeten Methode und festgelegten URI dargestellt.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Tabl2.png)
+
+#Prototyp UI
+
+##Gestaltungslösung
+
+In Meilenstein 2 wurde festgelegt, dass das Paperbased-Prototyping-Verfahren zum Ermitteln der Gestaltungslösung verwendet werden soll. Die Gründe beruhen auf der Vielfältigkeit des Verfahrens. Es erfordert keinerlei Kosten und ist für allgemeine Änderungen und für Änderungen des Interfaces sehr geeignet, da es sich nur um Zeichnungen auf Papier handelt. Dadurch sind mögliche Iterationen schneller und einfacher umsetzbar.
+
+###Paperbased-Prototyping
+
+Im Folgenden werden die erstellten papierbasierten Prototypen in Reihenfolge dargestellt und erläutert:
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_login1.jpg)
+
+Ist der Benutzer bereits registriert, kann er durch die Eingabe von Benutzername und Passwort in das System gelangen und sich somit einloggen. Ist der Benutzer nicht registriert, so muss er zunächst eine Registrierung vollziehen.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_login2.jpg)
+
+Die Registrierung erfolgt durch die Eingabe von Benutzername, Passwort und E-Mail.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_hauptmenu.jpg)
+
+Das Hauptmenü besteht aus 6 Buttons: Karte, Route erstellen, Wetter, Nachrichten, Meine Routen, Profil-Einstellungen
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_karte.jpg)
+
+Sobald der Benutzer den Button 'Karte' tätigt, öffnet sich die Karte mit den Umgebungsinformationen und dem aktuellen Standort. Zusätzlich kann er andere Orte erforschen, indem er den erwünschten Ort in das Eingabefeld eingibt.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_routeerstellen1.jpg)
+
+Tätigt der Benutzer den Button 'Route erstellen', gelangt er ebenfalls auf die Karte. Dort kann er die erwünschte Reitzeit angeben und den Reitstil.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_routeerstellen2.jpg)
+
+Durch Tätigen des Reitstils öffnen sich Optionen, die sich in 'Schritt' und 'Gallopp' unterscheiden. Jeder Reitstil enthält konstante Mittel-Geschwindigkeiten [(3)](http://equivetinfo.de/html/eckdaten_pferd.html), die als Kriterien zur Suche der Routen genutzt werden. Durch den Button 'Suche' wird nach der Besten Alternativ-Route gesucht.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_routeerstellen3.jpg)
+
+Die Route wird gefunden und angezeigt. Durch den Button 'Starten' kann die Route gestartet werden.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_routeerstellen4.jpg)
+
+Die Route wird schriftlich navigiert und gleichzeitig auditiv wiedergegeben. Durch den Button 'Beenden' wird die Route beendet.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_routeerstellen5.jpg)
+
+Nach Beenden der Route erscheint ein Fenster zum Erfassen eines Berichts. Dies ist für die Benutzer optional.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_wetter1.jpg)
+
+Tätigt der Benutzer im Hauptmenü den Button 'Wetter', so erscheint dieses Fenster. Durch Eingabe des Ortes und anschließend durch das Tätigen des 'Wetter'-Buttons werden die Werte für den erwünschten Ort angezeigt.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_wetter2.jpg)
+
+Hier wird die Temperatur und der Niederschlag im 3-Stunden Takt angezeigt.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_nachricht1.jpg)
+
+Tätigt der Benutzer den 'Nachrichten'-Button, so erscheint das Nachrichten-Fenster. Hier kann der Benutzer auf seine Nachrichten zugreifen und die neuesten Nachrichten lesen.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_nachricht2.jpg)
+
+Die obere Abbildung stellt die Kommunikation durch Nachrichtenaustausch zwischen zwei unterschiedlichen Benutzern dar.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_meinerouten.jpg)
+
+Durch den 'Meine Routen'-Button im Hauptmenü, werden dem Benutzer die bereits erstellten Routen angezeigt.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_profil1.jpg)
+
+Durch das Tätigen des 'Profil-Einstellungen'- Buttons gelangt der Benutzer in die Einstellungen und kann dort sein Profil-Foto, Benutzername, Passwort und sein Status ändern und speichern.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Bilder_eis_prototyp/prototyp_profil2.jpg)
+
+Dies ist die Sicht eines Benutzers, der das Profil eines anderen Benutzers aufruft. Durch den Button 'Nachricht senden' kann der Benutzer eine Nachricht senden (siehe Abbildung 16). Zusätzlich sieht er erstellte Routen des Benutzers, die er auf der Karte abrufen kann.
