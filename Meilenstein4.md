@@ -36,3 +36,14 @@ Die XML-Dokumente müssen geparst werden, um die Daten nutzen zu können. Diese 
 Die Methode 'parseXMLAndStoreIt' ermöglicht das Parsen der XML-Daten. Die Wetterdaten, die in der Anwendung anzeigt werden sollen, werden in der Methode verglichen und die Daten werden mittels der GET-Methode in der Methode 'fetch-XML' abgerufen.\newpage\newpage
 
 Die Tabelle 1 soll eine einfache Strukturierung des XML-Schemas darstellen. Es soll aufweisen, welche Klassen innerhalb des XML-Schemas benutzt werden, welche ID's vorhanden sind. Durch die zum ID zugehörige Bezeichnung sollte klar werden, um welche Daten es sich bei der Repräsentation handelt.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/Tab1.png)
+
+Die Tabelle 1 soll eine einfache Strukturierung des XML-Schemas darstellen. Es soll aufweisen, welche Klassen innerhalb des XML-Schemas benutzt werden, welche ID's vorhanden sind. Durch die zum ID zugehörige Bezeichnung sollte klar werden, um welche Daten es sich bei der Repräsentation handelt.
+
+##Entity-Relationship-Modellierung
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein4/Bilder%20für%20das%20WIKI/ERModell001.png)
+
+Das-Entity-Relationship-Modell dient zur Modellierung von Daten. Dabei werden technische Aspekte nicht berücksichtigt. Das ER-Diagramm besteht hauptsächlich aus den Entitäten, den Attributen und den Beziehungstypen. Bei Attributen handelt es sich um die Eigenschaften von Entitäten. Die Entitäten sind durch Beziehungstypen miteinander verbunden.
+Die gesamte Datenmodellierung der Applikation soll durch ein Entity-Relationship-Diagramm verdeutlicht werden. Die Entität 'User' hat beispielsweise die Attribute 'User id', 'Name', 'E-Mail', 'Passwort' und kann die Entität 'Karte' aufrufen, die die Attribute 'Geodaten', 'Umgebene Reiterhöfe' und 'Rastplätze' enthält. Durch die Modellierung soll dargestellt werden, welche Entitäten vorhanden sind und wie diese in Zusammenhang stehen.
