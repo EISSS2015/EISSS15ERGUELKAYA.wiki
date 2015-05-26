@@ -248,6 +248,7 @@ Zu den Stakeholdern Reiter und Reit-Interessierte werden je zwei Personae erfass
 **Persona: Erfahrene Reiterin**
 
 ![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/frida.jpg)
+[Foto1](http://face2face-magazin.de/wp-content/uploads/2014/07/Profilbild-Facebookseite.jpg)
 
 Name: Frida Paul
 
@@ -272,6 +273,7 @@ Sie reitet seit dem sie 16 ist. In ihrer Freizeit ist sie eine leidenschaftliche
 **Persona: Erfahrener Reiter**
 
 ![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/michael.png)
+[Foto2](http://www.chemie.tu-darmstadt.de/media/ak_claus/mitarbeiterfotos/friedrich_web.png)
 
 Name: Michael Berg
 
@@ -297,6 +299,7 @@ Er ist verheiratet und hat eine kleine Tochter von 2 Jahren. Michael arbeitet al
 **Persona: Reit-Interessierte
 
 ![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/anke.jpg)
+[Foto3](http://img.animemanga.de/fanfic/characters/113527/complete/33102.jpg)
 
 Name: Anke Nadel
 
@@ -320,6 +323,7 @@ Anke Nadel ist 18 Jahre alt und wohnt in Köln. Sie ist Schülerin der Klasse 12
 **Persona: Sponsoren**
 
 ![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/rudolf.jpg)
+[Foto4](http://www.systemagazin.de/serendipity/uploads/wimmer1.jpg)
 
 Name: Rudolf Grün
 
