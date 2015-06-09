@@ -235,7 +235,7 @@ Der Reiter möchte neue Leute kennenlernen und dabei unter gewissen Voraussetzun
 
 ![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Bilder%20für%20das%20WIKI/Gloss.png)
 
-**Funktionale Anforderung**
+##Funktionale Anforderung**
 
 **F110 Identifikation der Nutzer**
 
@@ -262,7 +262,7 @@ Das System muss dem Nutzer ein "Status" bereitstellen anhand der Nutzer sich  in
 Das System muss dem Nutzer eine Wettervorhersage anbieten.
 
 
-**Organisatorische Anforderung
+##Organisatorische Anforderung
 
 **O80 Registrierung**
 
@@ -277,7 +277,7 @@ Das System darf nur über eine Registrierung den Zugriff in das System gewährle
  Das System soll dem Benutzer die Möglichkeit bieten, eigene Benutzerinformationen mit anderen Benutzern zu teilen. 
 
 
-**Qualitative Anforderung**
+##Qualitative Anforderung
 
 **Q80 persistente Speicherung**
 
