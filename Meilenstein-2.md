@@ -84,7 +84,7 @@ Durch die vielen Vorteile der Norm, kann der Benutzer konkret analysiert werden.
 
 Im folgenden Abschnitt sollen geeigente Methoden für die Umsetzung der nutzerzentrierten Gestaltunglösung gewählt werden. Um präzisere Entscheidungen treffen zu können, soll der in Abbildung 1 dargestellte benutzerzentrierte Gestaltungsprozess nach der Norm ISO 9241 Teil 210 nochmals in Betracht gezogen werden. 
 
-![Der Nutzerzentrierte-Gestaltungsprozess nach der ISO 9241 Teil 210](http://2011.hci.international/userfiles/images/Figure(3).gif)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%202/Meilenstein%202%20Artefakte/Bilder/ISO.png)
 
 Der erste Schritt besteht darin, dass der menschzentrierte Gestaltungsprozess geplant werden soll. Dies beginnt mit dem Verstehen und Festlegen des Nutzungskontextes. Die Identifizierung und Erstellung von Nutzungskontexten dient zur Ermittlung von Anforderungen der Benutzer. Um die Anforderungen der Benutzer spezifisch erfassen zu können, muss eine detaillierte Benutzermodellierung erstellt werden. Zunächst müssen die Stakeholder identifiziert und anschließend User Profiles erstellt werden. Zur Erstellung der User Profiles werden reale Testpersonen befragt. Anschließend sollen Personae erstellt werden, um die Merkmale der Testpersonen eindeutig darstellen zu können. Nach der Benutzermodellierung kann die Identifizierung des Nutzungskontextes erfasst werden. \newline \newline
 Um geeignete Gestaltungs-Lösungen zu finden, sollten in der Entwicklungsphase Papierbasierte-Prototypen erstellt werden. Computerbasierte Prototypen bieten zwar eine von selbst ablaufende Animationsmöglichkeit an, jedoch ist die Umsetzung einer Flash-Animation beispielsweise aus zeitlichen Gründen nicht realisierbar. Ausserdem sollte erwähnt werden, dass mehrere Lösungen zum Prototypen vorhanden sein sollten, um die bestmögliche Design-Lösung zu erhalten. Dieses Argument spricht für das Papierbasierte-Prototyp, da diese aus reinen Skizzen besteht und einen nicht zu großen Arbeitsaufwand, im Vergleich zur Animation, mit sich trägt. \newline \newline
@@ -111,14 +111,26 @@ Stakeholder werden als
 
 > Einzelperson oder Organisation, die ein Anrecht, einen Anteil, einen Anspruch oder ein Interesse auf ein beziehungsweise an einem System oder an dessen Merkmalen hat, die ihren Erfordernissen und Erwartungen entsprechen
 
-definiert. Dementsprechend werden zunächst die potentiellen Stakeholder aufgelistet, die für den Meilenstein 2 notwendigerweise erfasst werden müssen, um das Kommunikationsmodell qualitativ gestalten und erfassen zu können. Die Benutzermodellierung wird anschließend in Meilenstein 3 fortgesetzt. Nun zu den Stakeholdern:
+definiert. Dementsprechend werden zunächst die potentiellen Stakeholder aufgelistet, die für den Meilenstein 2 notwendigerweise erfasst werden müssen, um das Kommunikationsmodell qualitativ gestalten und erfassen zu können. Die Benutzermodellierung wird anschließend in Meilenstein 3 fortgesetzt.
 
 
-**Reiter**: Reiter sollen die primären Benutzer des Systems darstellen. Sie sollen mit dem System direkt interagieren. Die Anwendung soll hauptsächlich zu ihrem Nutzen sein. Sie sollen alle Funktionalitäten des Systems nutzen können, weshalb die Gestaltung besonders zu ihrem Interesse geplant und vorgenommen werden sollte. 
+##Benutzer- und Interessengruppen
 
-**Reit-Interessierte**: Hierbei handelt es sich um Benutzer, die Interesse an der selben Aktivität teilen. Reit-Interessierte Menschen stellen unsere sekundären Benutzer dar. Sie können die Anwendung zu sonstigen Zwecken nutzen, wie z.B interessenbedingt als Kommunikationsmittel. Selbstverständlich wird die eigentliche Funktionalität ihrerseits nicht nutzbar sein.
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%202/Bilder%20für%20das%20WIKI/BenutzerUndInteressengruppen.png)
 
-**Sponsoren**: Durch die Anwendung könnten Sponsoren der Domäne Aufmerksamkeit erreichen. Die Anwendung soll nur auf den Reiter spezialisiert sein. Das bedeutet, dass Sponsoren nichts mit den Funktionalitäten der Anwendung anfangen können. Somit gelten sie als tertiäre Benutzer, die kein Interesse an dem System teilen, sondern als Zweckmäßigkeit nutzen können. 
+##Stakeholderanalyse
+
+Anhand in der Tabelle aufgelisteten Benutzer und Interessengruppen, können im weiterem Verlauf die Stakeholder definiert werden. Um eine ordentliche Repräsentationen von Stakeholder zu erhalten ist eine ausführliche Auflistung der Benutzer Merkmale essentiell notwendig.Zu nächst werden die Benutzer in Gruppen eingeteilt die wie folgt aussehen:
+
+
+**Reiter**: Der Stakeholder Reiter schließt alle Reiter,die seit mehreren Jahren reiten und Trainer die selbst als reiten ein. 
+Reiter sollen die primären Benutzer des Systems darstellen. Sie sollen mit dem System direkt interagieren. Die Anwendung soll hauptsächlich zu ihrem Nutzen sein. Sie sollen alle Funktionalitäten des Systems nutzen können, weshalb die Gestaltung besonders zu ihrem Interesse geplant und vorgenommen werden sollte. 
+
+
+**Reit-Interessierte**: Hierbei handelt es sich um Reit-intressierte, die Interesse an der selben Aktivität teilen und es neu erlernen oder sich vor kurzem zum reiten entschlossen haben. Reit-Interessierte stellen unsere sekundären Benutzer dar. Sie können die Anwendung zu sonstigen Zwecken nutzen, wie z.B interessenbedingt als Informationsquelle und Kommunikationsmittel.
+
+**Sponsoren**: Der Stakeholder Sponseren schließt Reitvereine,Veranstalter, Sponsoren und Höfe ein.
+Durch die Anwendung könnten  Sie innerhalb der Domäne Aufmerksamkeit erreichen. Die Anwendung soll nur auf den Reiter spezialisiert sein. Das bedeutet, dass Sponsoren nichts mit den Funktionalitäten der Anwendung anfangen können. Somit gelten sie als tertiäre Benutzer, die kein Interesse an dem System teilen, sondern als Zweckmäßigkeit nutzen können. 
 
 
 #Kommunikationsmodell
