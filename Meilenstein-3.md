@@ -9,19 +9,19 @@ Die Lokalisierung des aktuellen Standorts in der Google Maps Karte ist von gross
 Ziel des Proof-Of-Concepts ist die Erstellung der Google Maps Karte, welches den aktuellen Standort anzeigt.
 Die Programmierung erfordert die Registrierung eines API-Schlüssels auf der Google Developers Console [(1)](https://code.google.com/apis/console). Hierfür ist die Anmeldung mit dem Google Konto pflicht. Danach kann das Projekt erstellt werden und der Benutzer erhält den automatisch generierten API-Schlüssel. Dieser Schlüssel muss in der 'google-maps-api.xml' an die passende Stelle hinzugefügt werden.\newline
 
-![Datei 'google-maps-api.xml' mit dem generierten API-Schlüssel](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%202/Screenshots%20für%20die%20Dokumentation%20der%20POC's/Code1.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Meilenstein%203%20Artefakte/Bilder/GM1.png)
 
 Als nächstes werden vier Textviews in der 'activity maps.xml' Datei erstellt, mit jeweils einem Label und einem Textfeld für Breiten- und Längengrad für die GPS-Koordinaten. 
 
-![Ausschnitt aus der Datei 'activity maps.xml'](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%202/Screenshots%20für%20die%20Dokumentation%20der%20POC's/Code2.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Meilenstein%203%20Artefakte/Bilder/GM2.png)
 
 Um die Positionsdaten beziehen zu können, musste eine Verbindung mit einem Location-Provider hergestellt werden. Dies geschieht in der 'MapsActivity.java'. Erst werden die TextViews anhand der ID's abgerufen, die in der XML-Datei erstellt worden sind. Danach wird der Handle für den LocationManager abgerufen, der über den Code getSystemService(Context.LOCATION SERVICE) eine Verbindung mit dem LocationManager herstellt. Mit getLastKnownLocation("provider") wird dem LocationManager eine Anfrage nach dem aktuellen Standort gestellt, dessen Ergebnisse der Breiten- und Längengrad, die TextViews füllen.
 
-![OnCreate-Methode der Datei 'MapsActivity.java'](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%202/Screenshots%20für%20die%20Dokumentation%20der%20POC's/Code3.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Meilenstein%203%20Artefakte/Bilder/GM3.png)
 
 Da der Emulator keine GPS-Daten enthält, wurde die Ausführung lediglich auf einem mobilen Device durchgeführt. 
 
-![Anwendung in Ausführung](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%202/Screenshots%20für%20die%20Dokumentation%20der%20POC's/Screenshot_2015-05-05-23-30-00.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Meilenstein%203%20Artefakte/Bilder/APP1.png)
 
 **Testergebnisse**
 
@@ -42,16 +42,15 @@ Zunächst wurden fünf TextViews und fünf EditTexts in der 'activity main.xml' 
 Es wird eine zusätzliche Datei 'HandleXML' erstellt, worin ein XML-Parser die Verarbeitung der bereitgestellten Wetterdaten übernimmt. Es ist möglich ein eigenes Programm für das Parsen der XML-Datei zu schreiben, jedoch ist dies recht komplex und ist mit einem großen Zeitaufwand einzuschätzen. Aus dem Grund wurde das XMLPullParser verwendet, da es einfach in der Nutzung ist.
 Die Verarbeitung der Daten und somit das Parsen geschieht in der Methode 'parseXMLAndStoreIt'. Die 'fetchXML' ist für die Verbindung mit dem Server zuständig, welches die HTTP-Methode GET nutzt, um die Ressource anzufragen und aufzurufen. Hierfür wird die Verbindung zur URL hergestellt und über die setRequest-Methode die GET-Methode aufgerufen. 
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/Code4.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Meilenstein%203%20Artefakte/Bilder/Code4.png)
 
 Das Relevante in der 'MainActivity.java' ist die open-Methode. Dort wird der manuell eingegebene Ortsname in einer URL zusammengesetzt. Anschliessend wird ein neues HandleXML-Objekt erzeugt, welches für das Parsen der XML-Datei zuständig ist und die Ressourcen werden in der Anwendung angezeigt.
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/Code5.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Meilenstein%203%20Artefakte/Bilder/Code5.png)
 
 Die Anwendung wurde durch Eingabe von 20 verschiedenen Städtenamen getestet. Die resultierenden Werte wurden mit den Werten auf der Webseite verglichen. Das Ergebnis erwies sich als positiv. Alle Werte stimmen überein, sodass die Anwendung ihren Zweck erfüllt. Dieses Proof-Of-Concept konnte erfolgreich abgeschlossen werden.
 
-
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/Code6.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Meilenstein%203%20Artefakte/Bilder/Code6.png)
 
 
 ###Kommunikation über Google Cloud Messaging
@@ -248,7 +247,7 @@ Zu den Stakeholdern Reiter und Reit-Interessierte werden je zwei Personae erfass
 **Persona: Erfahrene Reiterin**
 
 ![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/frida.jpg)
-[Foto1](http://face2face-magazin.de/wp-content/uploads/2014/07/Profilbild-Facebookseite.jpg)
+[http://face2face-magazin.de/wp-content/uploads/2014/07/Profilbild-Facebookseite.jpg](http://face2face-magazin.de/wp-content/uploads/2014/07/Profilbild-Facebookseite.jpg)
 
 Name: Frida Paul
 
@@ -273,7 +272,7 @@ Sie reitet seit dem sie 16 ist. In ihrer Freizeit ist sie eine leidenschaftliche
 **Persona: Erfahrener Reiter**
 
 ![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/michael.png)
-[Foto2](http://www.chemie.tu-darmstadt.de/media/ak_claus/mitarbeiterfotos/friedrich_web.png)
+[http://www.chemie.tu-darmstadt.de/media/ak_claus/mitarbeiterfotos/friedrich_web.png](http://www.chemie.tu-darmstadt.de/media/ak_claus/mitarbeiterfotos/friedrich_web.png)
 
 Name: Michael Berg
 
@@ -299,8 +298,7 @@ Er ist verheiratet und hat eine kleine Tochter von 2 Jahren. Michael arbeitet al
 **Persona: Reit-Interessierte
 
 ![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/anke.jpg)
-[Foto3](http://img.animemanga.de/fanfic/characters/113527/complete/33102.jpg)
-
+[http://img.animemanga.de/fanfic/characters/113527/complete/33102.jpg](http://img.animemanga.de/fanfic/characters/113527/complete/33102.jpg)
 Name: Anke Nadel
 
 Alter: 18
@@ -467,23 +465,47 @@ Um Unstimmigkeiten im Bezug auf Ausdrücke und Fachwörter in dem Abschnitt 'Anf
 
 * **F10 Routen erstellen**
 
-Die ReiterApp muss Reitern vordefinierte Kriterien zur Eingabe bereitstellen(z.B. Zeit,Ziel) anhand dieser werden individuelle Routen gestaltet.
+Das System muss Reitern vordefinierte Kriterien zur Eingabe bereitstellen(z.B. Zeit,Ziel) anhand dieser werden individuelle Routen gestaltet.
 
 * **F20 Umgebungsinformationen anzeigen**
 
-Die ReiterApp muss dem Reiter Informationen(z.B. umliegende Reiterhöfe, Rastplätze) automatisch zur Route auf der Karte anzeigen.
+Das System muss dem Reiter Informationen(z.B. umliegende Reiterhöfe, Rastplätze) automatisch zur Route auf der Karte bemerkbar machen.
 
 * **F30 Kommunikation zu anderen Nutzern**
 
-Die ReiterApp sollte es ermöglichen mit anderen Nutzer zu kommunizieren um Erfahrungen auszutauschen.
+Das System sollte es ermöglichen mit anderen Nutzer zu kommunizieren um Erfahrungen auszutauschen.
 
 * **F40 Wetter Anzeige**
 
-Die ReiterApp muss aktuelle Wetterdaten bereitstellen und anzeigen.
+Das System muss aktuelle Wetterdaten bereitstellen und abrufen.
 
 * **F50 Erstellte Routen verändern**
 
-Die ReiterApp muss dem Reiter das ändern von Routen gestatten.
+Das System muss dem Reiter Änderungen von Routen gestatten.
+
+* **F60 Auditive Wiedergabe der Routen**
+
+Das System muss eine auditive Wiedergabe der Routen den Reitern zur Verfügung stellen. Die Wiedergabe muss jederzeit abrufbar sein.
+
+* **F70 Frühe Warnung bei Hindernissen**
+
+Das System muss die Reiter frühzeitig warnen und eventuelle Gefahren deutlich machen.
+Diese Anforderung resultiert aus dem Szenario 1.
+
+* **F80 Alternative Routen bieten**
+
+Das System muss den Benutzern der Anwendung Alternative Routen zur Verfügung stellen.
+Diese Anforderung resultiert aus dem Szenario 1.
+
+* **F90 Benachrichtigung an Nutzer bei neuen Nachrichten**
+
+Das System muss die Benutzer bei Erhalt von neuen Nachrichten informieren.
+
+* **F100 Benachrichtigung an Nutzer über Veränderungen an eigenen Routen durch andere Nutzer**
+
+Das System muss die Benutzer über Veränderungen an eigenen Routen informieren. 
+
+
 
 
 ###Organisatorische Anforderungen
@@ -504,6 +526,19 @@ Bei der Nutzung der ReiterApp muss die Akkuleistung möglichst gering sein.
 
 Die ReiterApp darf keine unbefugten Straße und Wege auf der Route anzeigen, die für Reiter mit Pferd verboten sind.
 
+* **O50 Wetter unabhängig**
+
+Das System muss Wetter unabhängig lauffähig bleiben.
+Diese Anforderung resultiert aus dem Szenario 2.
+
+* **O60 Ortsunabhängig**
+
+Das System muss überall erreichbar sein.
+
+* **O70 Vorkenntnisse unabhängig**
+
+Das System darf keine Vorkenntnisse an Wissen und Erfahrungen innerhalb der Domäne voraussetzen. Es muss verständlich und nutzbar für jeden Benutzer sein.
+
 
 ###Qualitative Anforderungen
 
@@ -515,10 +550,32 @@ Dem Nutzer dürfen nur aktuelle Informationen angezeigt werden.
 
 Das System darf nicht abstürzen oder den Prozess abbrechen.
 
+* **Q30 Benutzeroberfläche**
 
-Jede einzelne Anforderung ist wichtig für das resultierende Endergebnis. Jedoch sollten die Anforderungen priorisiert werden, um einen subjektiven Grad der Wichtigkeit im Bezug auf das Projekt und des Systems zu erhalten, die im fortlaufenden Projekt als Entscheidungsmaß dienen kann. Hierfür gilt:
+Das System muss eine einfache und ersichtliche Benutzeroberfläche bieten.
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/PrioAnforderung.png)
+* **Q40 Sprachsteuerung**
+
+Das System muss eine einfache und deutliche Sprachsteuerung bei auditiven Routenführungen haben.
+
+* **Q50 Darstellung**
+
+Das System muss dem Nutzer eine nachvollziehbare und übersichtliche Darstellung der angezeigten Informationen bereitstellen.
+
+* **Q60 Routen Aktualisieren
+
+Das System muss die Routen aktuell halten. Auch bei Änderungen durch andere Nutzer.
+
+* **Q70 Schnelle und effektive Bedienung**
+
+Das System muss eine ersichtliche und erkennbare Bedienung haben, die schnell und effektiv zum Nutzungsziel führt.
+
+
+Jede einzelne Anforderung ist wichtig für das resultierende Endergebnis. Jedoch sollten die Anforderungen priorisiert werden, um einen subjektiven Grad der Wichtigkeit im Bezug auf das Projekt und des Systems zu erhalten, die im fortlaufenden Projekt als Entscheidungsmaß dienen kann. Die Priorisierung erfolgt zum größten Teil durch die Kenntnisse, die durch die erstellten Szeanrien gewonnenen wurden. Hierfür gilt:
+
+**1 - sehr wichtig bis 5 - nicht wichtig**
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/Prio.png)
 
 ###Fazit der Anforderungsanalyse
 
@@ -536,20 +593,21 @@ Es sind verschiedene Alternativ-Methoden zur Arbeitsermittlung vorhanden. Mit de
 Der Essential Use Case nach Constantine und Lockwood analysiert auf der einen Seite die abstrakte Sicht des Benutzers und auf der Anderen Seite die Antwort des Systems an den Benutzer. Die technische Sicht wird hier nicht betrachtet. Die erstellten Essential Use Cases werden im weiteren Verlauf mit Concrete Use Cases präzisiert. Die Concrete Use Cases beschreiben die Aufgaben der Benutzer mit dem System. Das wichtige ist hierbei die Präzision der Beschreibung. Um ein benutzergerechtes Endsystem zu liefern, die die Anforderungen des Benutzers erfüllt, ist das Essential Use Case und das Concrete Use Case eine optimale Wahl zur Arbeitsermittlung.
 Zu jeder funktionalen Anforderung soll ein Essential Use Case erfasst werden, welches wiederrum in Concrete Use Cases unterteilt wird. Welches Essential Use Case welcher funktionalen Anforderung angehört, kann vom Untertitel des jeweiligen Essential Use Cases entnommen werden.
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/EUS1.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/USECASE/EUC1.png)
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/EUS2.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/USECASE/EUC2.png)
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/EUS3.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/USECASE/EUC3.png)
+
 
 ###Concrete Use Cases
 
 Im folgenden werden die in den Essential Use Cases erstellten Aufgaben in Concrete Use Cases verfeinert. Dadurch sollen die einzelnen Benutzer-Aufgaben präzisiert werden. Im Gegensatz zu den Essential Use Cases wird hier die technische Sicht betrachtet. Wie bei den Essential Use Cases kann auch hier aus den Untertiteln entnommen werden, welcher Concrete Use Case, welchem Essential Use Case beziehungsweise, welcher funktionalen Anforderung angehört.
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/CUC1.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/USECASE/CUC1.png)
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/CUC2.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/USECASE/CUC2.png)
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/CUC3.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/USECASE/CUC3.png)
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/CUC4.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%203/Grafiken-Wiki/USECASE/CUC4.png)
