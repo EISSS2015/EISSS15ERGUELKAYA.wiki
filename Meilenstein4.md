@@ -235,7 +235,7 @@ Der Reiter möchte neue Leute kennenlernen und dabei unter gewissen Voraussetzun
 
 ![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Bilder%20für%20das%20WIKI/Gloss.png)
 
-##Funktionale Anforderung**
+##Funktionale Anforderung
 
 **F110 Identifikation der Nutzer**
 
