@@ -11,15 +11,15 @@ Ein Benutzer gibt verschiedene Daten von sich preis. Ausserdem enthalten die Kar
 Da eine Android-Applikation entwickelt werden soll, ist die Repräsentation der Daten im Zusammenhang mit dem Repräsentationsformat XML die beste Möglichkeit für dieses Projekt, da das Format in der Entwicklung bereits involviert ist und in dem Modul 'Web-basierte Anwendungen 2' praktisch umgesetzt wurde.
 Aus diesem Grund soll die Strukturierung der Daten anhand von XML-Schemata dargestellt und erläutert werden. Hierfür werden zunächst die XML-Dateien präsentiert werden. Im weiteren Verlauf werden zu den XML-Dateien zugehörigen XML-Schemata dargestellt und erläutert werden. \newline
 
-Die Sprache XML wurde entwickelt, um Daten zu beschreiben. Bevor die erstellten XML-Dateien dargestellt und erläutert werden, soll kurz auf die Wetterfunktion eingegangen werden. Die XML-Datei, die für die Wetterrepräsentation benötigt und entnommen wird kann unter der Referenz \cite{lit2} aufgerufen werden. Bei der vorgegebenen URL handelt es sich dabei um die Wetterdaten für die Stadt Frechen. Da die XML-Datei bereits vorgegeben ist und abgerufen werden kann, wird nicht mehr weiter darauf eingegangen.\newline
+Die Sprache XML wurde entwickelt, um Daten zu beschreiben. Bevor die erstellten XML-Dateien dargestellt und erläutert werden, soll kurz auf die Wetterfunktion eingegangen werden. Die XML-Datei, die für die Wetterrepräsentation benötigt und entnommen wird kann unter der Referenz \cite{lit2} aufgerufen werden. Bei der vorgegebenen URL handelt es sich dabei um die Wetterdaten für die Stadt Frechen. Da die XML-Datei bereits vorgegeben ist und abgerufen werden kann, wird nicht mehr weiter darauf eingegangen.
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Bilder%20für%20das%20WIKI/routexml.png)
 
 Die XML-Datei der Route ist am umfangreichsten, weshalb diese beschrieben und erläutert werden soll. Die XML-Datei zur Nachricht und zu Profil wird nicht weiter erläutert, da es einen ähnlichen einfacherern Aufbau enthält.
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Meilenstein%204%20Artefakte/Bilder/xmlroute.png)
-
 Die Route enthält eine Menge von Daten. Aus der Abbildung 1 kann entnommen werden, dass das root-Element 'Routen' ist. Die Route hat ein Kindelemente undzwar 'Route'. Das Element 'Route' hat weitere Kindelemente wie 'ID', 'Geodaten', 'Streckenlänge', 'Dauer' und 'Bericht'. Die ID soll die Route eindeutig identifizieren. Die 'Geodaten' unterteilen sich in weitere Elemente: 'Startposition' und 'Zielposition'. Diese beiden enthalten die Attribute 'Längengrad' und 'Breitengrad' für die Positionierung auf der Karte. Da der aktuelle Standort beim Öffnen der Karte automatisch angezeigt wird, sind diese Angaben Pflicht. 'Bericht' unterteilt sich nochmal in weitere Kindelemente. Diese soll Auskunft über die Route geben. Das heisst, es werden Informationen zum 'Startpunkt' und 'Endpunkt' der Route und Gefahren erfasst. Der Bericht muss einen Datum enthalten, damit die Benutzer sehen, ob es sich um einen aktuellen Bericht handelt. 
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Meilenstein%204%20Artefakte/Bilder/xmlnachricht.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Bilder%20für%20das%20WIKI/nachrichtxml.png)
 
 ![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Meilenstein%204%20Artefakte/Bilder/XMLPROFIL.png)
 
@@ -28,19 +28,27 @@ Die Route enthält eine Menge von Daten. Aus der Abbildung 1 kann entnommen werd
 
 Anhand der XML-Schemata ist die Strukturierung der Daten nochmals deutlich zu erkennen. Hier kann man die einzelnen Elemente und die zugehörigen Attribute entnehmen. So sind die Attribute Längengrad und Breitengrad beispielsweise vom Typ float. Wichtig ist auch, dass z.B die Anzahl der Routen durch maxOccurs und minOccurs festgelegt sind. Das Element 'Route' kann garnicht oder mehrmals auftreten.
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Meilenstein%204%20Artefakte/Bilder/xsdroute1.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Bilder%20für%20das%20WIKI/routexsd.png)
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Meilenstein%204%20Artefakte/Bilder/xsdroute2.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Bilder%20für%20das%20WIKI/routexsd2.png)
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Meilenstein%204%20Artefakte/Bilder/xsdnachricht.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Bilder%20für%20das%20WIKI/nachrichtxsd.png)
 
 ![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Meilenstein%204%20Artefakte/Bilder/XSDPROFIL.png)
 
 ##Entity-Relationship-Modellierung
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Meilenstein%204%20Artefakte/Bilder/ERModell001.png)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Bilder%20für%20das%20WIKI/ERModell001.png)
+Die gesamte Datenmodellierung der Applikation soll durch ein Entity-Relationship-Diagramm verdeutlicht werden. Die Entität 'User' hat die Attribute 'User id', 'Name', 'E-Mail', 'Passwort' und kann die Entität 'Karte' aufrufen, die die Attribute 'Geodaten', 'Umgebene Reiterhöfe' und 'Rastplätze' enthält.
 
-Die gesamte Datenmodellierung der Applikation soll durch ein Entity-Relationship-Diagramm verdeutlicht werden. Die Entität 'User' hat beispielsweise die Attribute 'User id', 'Name', 'E-Mail', 'Passwort' und kann die Entität 'Karte' aufrufen, die die Attribute 'Geodaten', 'Umgebene Reiterhöfe' und 'Rastplätze' enthält. Durch die Modellierung soll dargestellt werden, welche Entitäten vorhanden sind und wie diese in Zusammenhang stehen.
+Über die Karte können Routen erstellt werden. Die erstellten Routen enthalten wiederum Berichte und ein Verlauf zur jeder Route. 
+
+Der Benutzer kann bereits erstellte Routen in 'Meine Routen' aufrufen, die ebenfalls die Berichte enthalten. 'Meine Routen'.
+
+Jeder registrierte User enthält ein eigenes Profil. Um den Nachrichtenaustausch darstellen zu können, mussten zwei Entitäten zu den User-Profilen erstellt werden: 'Profil' und 'Profil anderer Nutzer'.
+
+
+Der Nachrichtenaustausch zweier Benutzer folgt über die Entität 'Unterhaltung', welches den Profilen zugeordnet ist. Jede Unterhaltung besitzt eine 'Routen id'. Über diese kann der User eine Unterhaltung eindeutig einer Route zuordnen. Jede Unterhaltung wird über ein Thema beschrieben. Des weiteren beinhaltet die Entität 'Unterhaltung', die User id von beiden Teilnehmern und eine 'Nachrichten id'. Über diese werden die ausgetauschten Nachrichten zugeordnet. Außerdem wird die Thematik einer Unterhaltung unter dem Attribut 'Thema' kurz beschrieben.
 
 #WBA-Modellierung
 
