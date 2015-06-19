@@ -1,16 +1,16 @@
 #Evaluationsergebnisse UI
 
-##Think Aloud
+#Think Aloud
 
 In Meilenstein 2 wurde festgelegt, dass die Evaluation anhand der Methodik 'Think Aloud' durchgeführt werden soll. 
 Hierfür werden verschiedene Testpersonen hinzugezogen. Um effiziente Ergebnisse erreichen zu können, sollen unter Anderem, die realen Benutzer miteinbezogen werden. Die Videos zu dem Think Aloud-Test können in der Github-Seite angeschaut werden.
 
-**Aufwärmphase
+#Aufwärmphase
 
 In der Aufwärmphase wurden die Testpersonen ermutigt laut zu denken. Es wurde anhand von verschiedenen Aufgaben erklärt, wie der Ablauf des Testens geschehen sollte. So hat beispielsweise die Testperson Mehtap Yasar die Aufgabe bekommen, die Wetterdaten für Gummersbach aufzurufen. Selbstverständlich handelt es sich dabei nicht um die eigentliche Aufgabe der Testperson.
 
 
-**Durchführung
+#Durchführung
 
 Es wurden 3 Testpersonen zum Testen des Prototyps eingeladen. Die Moderation übernahm jemand vom Entwicklerteam. Zum Testen wurde der Testperson das Prototyp vorgelegt. Damit die Testpersonen nicht in Verlegenheit geraten, wurde die Positionierung der Kamera nach ihren Wünschen festgelegt. Sobald die Kamera eingeschaltet war, wurde der Testperson die Aufgabe erklärt. Die Testperson wurde ermutigt in jedem Schritt, die sie tätigt, laut zu denken.
 
@@ -22,7 +22,8 @@ Im Folgenden werden die Aufgaben, das Protokoll und die Ergebnisse dokumentiert.
 		\caption{Durchführung der Evaluation - Links Testperson Zeynep M. - Rechts Moderatorin aus dem Entwicklerteam}
 \end{figure}
 \newpage
-**Ergebnis
+
+#Ergebnis
 
 Die papierbasierten Prototypen wurden in Meilenstein 4 festgehalten. In den Protokollen werden die Prototypen, die in dem Moment von der Testperson getestet wurden, textuell in eckigen Klammern festgehalten. Zur Veranschaulichung dient folgendes:
 
@@ -34,11 +35,11 @@ Die papierbasierten Prototypen wurden in Meilenstein 4 festgehalten. In den Prot
 \end{figure}
 
 
-**Aufgabe 1 - Testperson: Mehtap Yasar
+#Aufgabe 1 - Testperson: Mehtap Yasar
 
 [Moderatorin: Die Aufgabe beinhaltet, das Erstellen einer Route und diese anschließend mit anderen zu teilen. Hierfür müssen die Schritte 'Registrierung im System', 'Anmelden', 'Route Erstellen' und 'Route teilen' überwältigt werden]
 
-*Protokoll
+#Protokoll
 
 
 [Login]
@@ -84,7 +85,7 @@ Da sehe ich jetzt die Navigation,dann war es das eigentlich. Das navigiert mich.
 Mein Aufgabe war es noch, alles zu teilen.
 Meine Route zu teilen, ich kann meine Route beschreiben, wo ich war und wie ich es fand und welche Gefahren und die Beschreibung.Danach teile ich meine Routen.\newpage
 
-**Fazit der Testperson
+#Fazit der Testperson
 
 Moderatorin: Du hast jetzt eine Route erstellt und damit wir den Prototypen 
 bestmöglich verbessern können. Brauchen wir ein Feedback von dir. Kannst du uns positive und negative Aspekte nennen, was du am System, was dich positiv und negativ beeinflusst hat.
@@ -142,11 +143,11 @@ Das Teilen der Route ist nützlich; kann nützlich für andere sein & "Ort" Eing
 \caption{Evaluation - Aufgabe 1- Positive/Negative Aspekte}
 \end{table}
 
-Aufgabe 2 - Testperson: Erdem Gören
+##Aufgabe 2 - Testperson: Erdem Gören
 
 Die Aufgabe beinhaltet den Abruf der Wetterdaten zu irgendeiner Stadt. Die Wetterdaten sollen im 3-Stunden-Takt angezeigt werden.
 
-Protokoll
+#Protokoll
 [Login]
 Okay, also drück ich jetzt als erstes auf registrieren.
 [Registrierung]
@@ -157,16 +158,25 @@ So. Genau. Dann drücke ich auf Wetter.
 [Wetter]
 Und gebe meinen Ort ein, wo ich das Wetter dann abrufen möchte und drücke auf Wetter. So dann gehe ich auf weiter (Button mit den Pfeilen angeklickt). Okay dann sind die Zeitddaten denke ich mal eingegeben wann und wo, wie das Wetter sein wird und zu welchen Ortzeiten.
 
-**Fazit der Testperson
+#Fazit der Testperson
 
 [Moderatorin: So, jetzt haben wir das System getestet. Du hast das System getestet. Und ich würde gerne von dir einen Feedback haben, also das du einen Fazit zu jedem Prototypen ziehst, wo es dann ein Endergebnis quasi protokolliert werden kann.]
 
-[Login] Ja also, hier habe ich ja direkt gesehen, dass ich mich erst mal registrieren muss. Das fand ich übersichtlich. Dann werde ich weitergeleitet zu der Registrierung.
-[Registrierung] Hier ist auch alles übersichtlich. 
-[Login] Hier wieder auch. 
+[Login]
+ Ja also, hier habe ich ja direkt gesehen, dass ich mich erst mal registrieren muss. Das fand ich übersichtlich. Dann werde ich weitergeleitet zu der Registrierung.
+
+[Registrierung] 
+Hier ist auch alles übersichtlich. 
+
+[Login] 
+Hier wieder auch. 
 [Hauptmenü] So, das ist am Besten. Hier ist alles in Kategorien aufgeteilt. Dann wusste ich direkt wo ich drauf klicken muss. Ich gehe aufs Wetter. 
-[Wetter Prototyp 1] So, hier habe ich mich etwas verwirrt, weil ich hier jetzt meinen Ort eingebe, wäre ich davon ausgegangen, dass ich erst einmal hier drauf klicke (Wetter-Button), aber dann auf die nächste Seite weitergeleitet werde. Ich bin nicht davon ausgegangen, dass alles hier dann wieder steht. Damit ich dann merke, dass hier dann alles wieder steht, hätte ich hier dann ein 'Weiter' erwartet vor diesen zwei Pfeilen, sodass ich merke, okay ich kann nochmal extra weiter gehen, um dieses Gesamtergebnis nochmal detailliert zu sehen.
-[Wetter Prototyp 2] Und hier war das dann der Fall und die Sache nun ist, um weiter zurück zu gehen, müsste ich hierhin klicken (Zurück-Taste des Handys) und dann wäre ich wieder auf den einzelnen Seiten, würde dann hier einen Button erwarten, wo dann 'Beenden' steht, wo ich dann wieder auf diese Seite (Hauptmenü) weitergeleitet werde. Sonst war alles übersichtlich.
+
+[Wetter Prototyp 1] 
+So, hier habe ich mich etwas verwirrt, weil ich hier jetzt meinen Ort eingebe, wäre ich davon ausgegangen, dass ich erst einmal hier drauf klicke (Wetter-Button), aber dann auf die nächste Seite weitergeleitet werde. Ich bin nicht davon ausgegangen, dass alles hier dann wieder steht. Damit ich dann merke, dass hier dann alles wieder steht, hätte ich hier dann ein 'Weiter' erwartet vor diesen zwei Pfeilen, sodass ich merke, okay ich kann nochmal extra weiter gehen, um dieses Gesamtergebnis nochmal detailliert zu sehen.
+
+[Wetter Prototyp 2] 
+Und hier war das dann der Fall und die Sache nun ist, um weiter zurück zu gehen, müsste ich hierhin klicken (Zurück-Taste des Handys) und dann wäre ich wieder auf den einzelnen Seiten, würde dann hier einen Button erwarten, wo dann 'Beenden' steht, wo ich dann wieder auf diese Seite (Hauptmenü) weitergeleitet werde. Sonst war alles übersichtlich.
 
 \begin{table}[ht!]
 \begin{tabular}{p{5,5cm} p{5,5cm}c |c }
@@ -178,11 +188,11 @@ Hauptmenü verständlich in Kategorien aufgeteilt  & Button zum Beenden der Wett
 \caption{Evaluation - Aufgabe 2 - Positive/Negative Aspekte}
 \end{table}
 
-Aufgabe 3 - Testperson: Gamze Arslan
+#Aufgabe 3 - Testperson: Gamze Arslan
 
 Die Aufgabe beinhaltet Verfassen und Absenden einer Nachricht an einen Benutzer, der eine Route erstellt hat. Die Testperson soll dem Benutzer eine Frage über die Route stellen. Hierfür müssen folgende Schritte erledigt werden: 'Anmelden', 'Route finden', 'Profil aufrufen'. Die Testperson soll davon ausgehen, dass sie sich bereits registriert und Anmeldedaten zur Verfügung hat.
 
-**Protokoll
+#Protokoll
 
 [Login]
 
@@ -209,7 +219,7 @@ Okay, okay, also ist das das Profil von der Person, die diese Route hatte, ja?
 
 Okay, so dann schicken wir mal eine Nachricht. Und dann frag ich ihn einfach mal, wie seine Erfahrung mit dieser Route ist.
 
-**Fazit der Testperson
+#Fazit der Testperson
 
 [Moderatorin: So, könntest du denn jetzt einen Fazit dazu ziehen, was du schlecht fandst und was du gut fandst?]
 
@@ -247,7 +257,7 @@ Chatseite übersichtlich & \\ \hline
 \caption{Evaluation - Aufgabe 3 - Positive/Negative Aspekte}
 \end{table}
  
-**Fazit zu der Evaluation
+#Fazit zu der Evaluation
 
 Die Durchführung der Evaluation hat ergeben, dass die Gestaltungslösung im Ganzen gut durchdacht ist, wiederum noch weitere offene Lücken aufwies. Das Android Styleguide wurde teilweise nicht eingehalten, sodass die Gestaltungslösung nochmal komplett überarbeitet werden musste.
 Die aus dem Feedback der Testpersonen resultierten Kritikpunkte wurden im Nachhinein zur Verbesserung des Prototypen genutzt.
