@@ -318,3 +318,19 @@ Durch das Tätigen des 'Profil-Einstellungen'- Buttons gelangt der Benutzer in d
 ![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Meilenstein%204%20Artefakte/Bilder/prototyp_profil2.jpg)
 
 Dies ist die Sicht eines Benutzers, der das Profil eines anderen Benutzers aufruft. Durch den Button 'Nachricht senden' kann der Benutzer eine Nachricht senden (siehe Abbildung 16). Zusätzlich sieht er erstellten Routen des Benutzers, die er auf der Karte abrufen kann.
+
+##Pseudocode zur Ermittlung von Routen
+
+
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Meilenstein%204%20Artefakte/Bilder/prototyp_profil1.jpg)
+
+
+Bei dem in Abbildung 8 dargestellten Pseudocode, handelt es sich um den Pseudocode des Dijkstra Algorithmus. Der Pseudocode wurde um einige Zeilen ergänzt und kann in zwei Abschnitte unterteilt werden. Der erste Teil kümmert sich um die Initialisierung und der zweite Teil um die Schleife, die die Route ermittelt.
+
+Zunächst werden alle Knoten ermittelt. 
+
+Durch die vom Benutzer eingegeben Kriterien, Reitstil und Zeit wird die Länge der Strecke  ermittelt, die der Reiter erreichen kann unter diesen Kriterien. Die Geschwindigkeit wird anhand dem vom Benutzer ausgewähltem Reitstil erfasst. Dabei werden Geschwindigkeitsangaben für den jeweiligen Reitstil übermittelt. Der Reiter gibt an, wie lange er reiten möchten. Diese Angabe wird bei der Berechnung der Entfernung genutzt.
+Die Entfernung ist das Produkt von Zeit und Geschwindigkeit. Dabei sagt die Entfernung aus, wie weit der Reiter eine Route ausführen kann. Die Route wird dann anhand dieser Entfernung ermittelt. 
+
+Die Main-Schleife ist zuständig für die Ermittlung der Route. Die Schleife prüft alle Knoten, bis Q leer ist oder die Abbruchbedingung am Ende der Schleife erfüllt ist. 
+Die Distanz des Startknotens wird als permanent markiert und die restlichen Distanzen als temporär. Anschließend werden die Distanzen von den Nachbarknoten des Starknotens durch die Addition von dessen Distanzen mit den Kantengewichten ermittelt. Die Distanz wird aktualisiert (der Vorgänger wird ersetzt), wenn die Distanz eines anderen Knotens kleiner ist, als die des aktuellen Knotens. Zu Letzt wird geprüft, ob die ermittelte Distanz die Entfernung überschreitet. Wenn ja, wird die Schleife abgebrochen und die Route wird erstellt oder die Schleife wird ein weiteres Mal durchgelaufen.
