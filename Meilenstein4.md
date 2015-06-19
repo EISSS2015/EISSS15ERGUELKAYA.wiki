@@ -322,7 +322,7 @@ Dies ist die Sicht eines Benutzers, der das Profil eines anderen Benutzers aufru
 ##Pseudocode zur Ermittlung von Routen
 
 
-![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Meilenstein%204%20Artefakte/Bilder/prototyp_profil1.jpg)
+![](https://github.com/EISSS2015/EISSS15ERGUELKAYA/blob/master/Meilenstein%204/Bilder%20f%C3%BCr%20das%20WIKI/pseudocode.png)
 
 
 Bei dem in Abbildung 8 dargestellten Pseudocode, handelt es sich um den Pseudocode des Dijkstra Algorithmus. Der Pseudocode wurde um einige Zeilen ergänzt und kann in zwei Abschnitte unterteilt werden. Der erste Teil kümmert sich um die Initialisierung und der zweite Teil um die Schleife, die die Route ermittelt.
